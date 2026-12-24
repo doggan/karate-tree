@@ -1,3 +1,4 @@
+import { Alert, Anchor, Badge, Group, Paper, Stack, Text, Title } from "@mantine/core";
 import { useEffect } from "react";
 import {
   ANNOTATION_LABELS,
@@ -18,27 +19,41 @@ const KIND_NOTES: Partial<Record<LinkKind, string>> = {
 function LinkList({ title, side, links }: { title: string; side: "teachers" | "students" | "peers"; links: Link[] }) {
   return (
     <section className={`links ${side}`}>
-      <h2>
-        {title} <span className="tally">{links.length}</span>
-      </h2>
+      <Title order={2} size="h5">
+        {title}{" "}
+        <Text span inherit c="gray.7" fw={400}>
+          {links.length}
+        </Text>
+      </Title>
       {links.length === 0 ? (
-        <p className="none">None on this chart</p>
+        <Text size="sm" c="gray.7">
+          None on this chart
+        </Text>
       ) : (
         <ul>
           {links.map(({ person, kind, sections, annotations }) => (
             <li key={person.id} className={kind}>
-              <a href={personHref(person.id)}>{person.name}</a>
-              <span className="meta">
-                {person.dates_printed.length > 0 && <span className="dates">{person.dates_printed.join(" / ")}</span>}
-                <span>{sections.join(", ")}</span>
-              </span>
-              {annotationsOf(person.id).length > 0 && <span className="doubt">This person needs review</span>}
-              {KIND_NOTES[kind] && <span className="meta">{KIND_NOTES[kind]}</span>}
+              <Anchor href={personHref(person.id)} fw={600}>
+                {person.name}
+              </Anchor>
+              <Text size="sm" c="gray.7">
+                {[person.dates_printed.join(" / "), sections.join(", ")].filter(Boolean).join(" · ")}
+              </Text>
+              {KIND_NOTES[kind] && (
+                <Text size="sm" c="gray.7">
+                  {KIND_NOTES[kind]}
+                </Text>
+              )}
+              {annotationsOf(person.id).length > 0 && (
+                <Badge variant="light" color="red">
+                  Needs review
+                </Badge>
+              )}
               {annotations.map((a) => (
-                <span key={a.id} className="doubt">
+                <Text key={a.id} size="sm" c="red.9">
                   {ANNOTATION_LABELS[a.type] ?? a.type}
                   {a.section && ` (${a.section})`}: {a.detail}
-                </span>
+                </Text>
               ))}
             </li>
           ))}
@@ -49,22 +64,28 @@ function LinkList({ title, side, links }: { title: string; side: "teachers" | "s
 }
 
 function PersonNote({ note, personId }: { note: Annotation; personId: string }) {
-  if (note.type === "possible_duplicate") {
-    const other = peopleById.get((note.person === personId ? note.other : note.person) ?? "");
-    return (
-      <li>
-        <strong>Possibly the same person as {other && <a href={personHref(other.id)}>{other.name}</a>}</strong>
-        <span>{note.detail}</span>
-      </li>
-    );
-  }
+  const other =
+    note.type === "possible_duplicate"
+      ? peopleById.get((note.person === personId ? note.other : note.person) ?? "")
+      : undefined;
   return (
     <li>
-      <strong>
-        {ANNOTATION_LABELS[note.type] ?? note.type}
-        {note.section && ` (${note.section})`}
-      </strong>
-      <span>{note.detail}</span>
+      <Text size="sm" fw={600}>
+        {other ? (
+          <>
+            Possibly the same person as{" "}
+            <Anchor href={personHref(other.id)} inherit>
+              {other.name}
+            </Anchor>
+          </>
+        ) : (
+          <>
+            {ANNOTATION_LABELS[note.type] ?? note.type}
+            {note.section && ` (${note.section})`}
+          </>
+        )}
+      </Text>
+      <Text size="sm">{note.detail}</Text>
     </li>
   );
 }
@@ -79,12 +100,13 @@ export function PersonPage({ id }: { id: string }) {
 
   if (!person) {
     return (
-      <main>
-        <h1>No such person</h1>
-        <p>
-          The name may have been corrected since this link was made. <a href={searchHref({})}>Search for them instead</a>.
-        </p>
-      </main>
+      <Stack gap="xs">
+        <Title order={1}>No such person</Title>
+        <Text>
+          The name may have been corrected since this link was made.{" "}
+          <Anchor href={searchHref({})}>Search for them instead</Anchor>.
+        </Text>
+      </Stack>
     );
   }
 
@@ -93,48 +115,59 @@ export function PersonPage({ id }: { id: string }) {
   const kinds = new Set([...teachers, ...students].map((l) => l.kind));
 
   return (
-    <main>
+    <>
       <div className="lineage">
         <LinkList title="Teachers" side="teachers" links={teachers} />
 
-        <article className="person">
-          <h1>{person.name}</h1>
-          {person.dates_printed.length > 0 && <p className="dates">{person.dates_printed.join(" / ")}</p>}
-          {person.notes.length > 0 && <p>{person.notes.join("; ")}</p>}
-          {person.printed_names.length > 0 && <p className="meta">Also printed as {person.printed_names.join(", ")}</p>}
+        <Paper component="article" className="person" withBorder shadow="xs" p="lg">
+          <Stack gap="lg">
+            <div>
+              <Title order={1} size="h2">
+                {person.name}
+              </Title>
+              {person.dates_printed.length > 0 && <Text>{person.dates_printed.join(" / ")}</Text>}
+              {person.notes.length > 0 && <Text>{person.notes.join("; ")}</Text>}
+              {person.printed_names.length > 0 && (
+                <Text size="sm" c="gray.7">
+                  Also printed as {person.printed_names.join(", ")}
+                </Text>
+              )}
+            </div>
 
-          {notes.length > 0 && (
-            <section className="review">
-              <h2>To review</h2>
-              <ul>
-                {notes.map((note) => (
-                  <PersonNote key={note.id} note={note} personId={id} />
+            {notes.length > 0 && (
+              <Alert color="red" title="To review">
+                <ul className="notes">
+                  {notes.map((note) => (
+                    <PersonNote key={note.id} note={note} personId={id} />
+                  ))}
+                </ul>
+              </Alert>
+            )}
+
+            <section>
+              <Title order={2} size="h5" mb={4}>
+                On the chart in
+              </Title>
+              <ul className="sections">
+                {person.sections.map((s) => (
+                  <li key={s}>
+                    <Anchor href={searchHref({ section: s })} size="sm">
+                      {s} {sectionsById.get(s)?.title}
+                    </Anchor>
+                  </li>
                 ))}
               </ul>
             </section>
-          )}
 
-          <section>
-            <h2>On the chart in</h2>
-            <ul className="sections">
-              {person.sections.map((s) => (
-                <li key={s}>
-                  <a href={searchHref({ section: s })}>
-                    {s} {sectionsById.get(s)?.title}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
-
-          {peers.length > 0 && <LinkList title="Double-headed arrow with" side="peers" links={peers} />}
-        </article>
+            {peers.length > 0 && <LinkList title="Double-headed arrow with" side="peers" links={peers} />}
+          </Stack>
+        </Paper>
 
         <LinkList title="Students" side="students" links={students} />
       </div>
 
       {(kinds.has("uncertain") || kinds.has("unclear")) && (
-        <dl className="legend">
+        <Group component="dl" className="legend" gap="xl" mt="xl">
           <div>
             <dt className="direct">Solid</dt>
             <dd>drawn as a solid line on the chart</dd>
@@ -147,8 +180,8 @@ export function PersonPage({ id }: { id: string }) {
             <dt className="unclear">Dotted</dt>
             <dd>can't tell from the photos who the line joins</dd>
           </div>
-        </dl>
+        </Group>
       )}
-    </main>
+    </>
   );
 }

@@ -1,7 +1,13 @@
+import { Alert, Badge, Button, Group, Paper, Select, Stack, Switch, Text, TextInput, Title } from "@mantine/core";
 import { useEffect } from "react";
 import { annotations, ERAS, people, REASON_LABELS, reviewReasons, sections, sectionsById } from "./data";
 import { personHref, replaceFilters } from "./route";
 import { search, type Filters } from "./search";
+
+const SECTION_OPTIONS = Object.entries(ERAS).map(([era, label]) => ({
+  group: `${era}: ${label}`,
+  items: sections.filter((s) => s.era === era).map((s) => ({ value: s.id, label: `${s.id} ${s.title}` })),
+}));
 
 export function SearchPage({ filters }: { filters: Filters }) {
   const results = search(filters);
@@ -15,92 +21,99 @@ export function SearchPage({ filters }: { filters: Filters }) {
   }, []);
 
   return (
-    <main>
-      <form className="filters" role="search" onSubmit={(e) => e.preventDefault()}>
-        <label className="field grow">
-          <span>Name</span>
-          <input
-            type="search"
-            autoFocus
-            autoComplete="off"
-            spellCheck={false}
-            placeholder="Miyagi, Ogushiku, Van Lenten"
-            value={filters.query}
-            onChange={(e) => change({ query: e.target.value })}
-          />
-        </label>
-        <label className="field">
-          <span>Chart section</span>
-          <select value={filters.section} onChange={(e) => change({ section: e.target.value })}>
-            <option value="">All sections</option>
-            {Object.entries(ERAS).map(([era, label]) => (
-              <optgroup key={era} label={`${era}: ${label}`}>
-                {sections
-                  .filter((s) => s.era === era)
-                  .map((s) => (
-                    <option key={s.id} value={s.id}>
-                      {s.id} {s.title}
-                    </option>
-                  ))}
-              </optgroup>
-            ))}
-          </select>
-        </label>
-        <label className="check">
-          <input type="checkbox" checked={filters.review} onChange={(e) => change({ review: e.target.checked })} />
-          Needs review
-        </label>
+    <Stack gap="lg">
+      <form role="search" className="filters" onSubmit={(e) => e.preventDefault()}>
+        <TextInput
+          label="Name"
+          type="search"
+          size="md"
+          autoFocus
+          autoComplete="off"
+          spellCheck={false}
+          placeholder="Miyagi, Ogushiku, Van Lenten"
+          value={filters.query}
+          onChange={(e) => change({ query: e.currentTarget.value })}
+        />
+        <Select
+          label="Chart section"
+          size="md"
+          placeholder="All sections"
+          data={SECTION_OPTIONS}
+          value={section?.id ?? null}
+          onChange={(value) => change({ section: value ?? "" })}
+          searchable
+          clearable
+          nothingFoundMessage="No section matches"
+        />
+        <Switch
+          label="Needs review"
+          size="md"
+          color="red"
+          checked={filters.review}
+          onChange={(e) => change({ review: e.currentTarget.checked })}
+        />
       </form>
 
-      {section && (
-        <section className="section-notes">
-          <h2>
+      {section && (section.notes.length > 0 || sectionDoubts.length > 0) && (
+        <Stack gap="xs" maw="70ch">
+          <Title order={2} size="h4">
             {section.id} {section.title}
-          </h2>
+          </Title>
           {section.notes.map((note) => (
-            <p key={note}>{note}</p>
+            <Text key={note}>{note}</Text>
           ))}
           {sectionDoubts.map((a) => (
-            <p key={a.id} className="doubt">
-              Section number unclear: {a.detail}
-            </p>
+            <Alert key={a.id} color="red" title="Section number unclear">
+              {a.detail}
+            </Alert>
           ))}
-        </section>
+        </Stack>
       )}
 
-      <p className="count" aria-live="polite">
-        {filtered ? `${results.length} of ${people.length} people` : `${people.length} people`}
-      </p>
-
-      {results.length === 0 ? (
-        <p className="empty">
-          Nobody matches. Try only a surname or the first few letters, or{" "}
-          <button type="button" onClick={() => replaceFilters({ query: "", section: "", review: false })}>
-            clear the search and filters
-          </button>
-          .
-        </p>
-      ) : (
-        <ul className="results">
-          {results.map(({ person, via }) => {
-            const reasons = reviewReasons(person.id);
-            return (
+      <Stack gap="xs">
+        <Text size="sm" c="gray.7" aria-live="polite" className="count">
+          {filtered ? `${results.length} of ${people.length} people` : `${people.length} people`}
+        </Text>
+        {results.length === 0 ? (
+          <Paper withBorder p="xl" className="empty">
+            <Text mb="md">Nobody matches. Try only a surname or the first few letters.</Text>
+            <Button variant="default" onClick={() => replaceFilters({ query: "", section: "", review: false })}>
+              Clear search and filters
+            </Button>
+          </Paper>
+        ) : (
+          <Paper withBorder component="ul" className="results">
+            {results.map(({ person, via }) => (
               <li key={person.id}>
                 <a href={personHref(person.id)}>
-                  <span className="who">
-                    <span className="name">{person.name}</span>
-                    <span className="dates">{person.dates_printed.join(" / ")}</span>
+                  <span>
+                    <Group component="span" gap="sm" align="baseline">
+                      <Text span fw={600}>
+                        {person.name}
+                      </Text>
+                      <Text span size="sm" c="gray.7">
+                        {person.dates_printed.join(" / ")}
+                      </Text>
+                    </Group>
+                    {via && (
+                      <Text span display="block" size="sm" c="gray.7">
+                        {via}
+                      </Text>
+                    )}
                   </span>
-                  {via && <span className="via">{via}</span>}
-                  {reasons.length > 0 && (
-                    <span className="doubt">{reasons.map((r) => REASON_LABELS[r] ?? r).join("; ")}</span>
-                  )}
+                  <span className="reasons">
+                    {reviewReasons(person.id).map((r) => (
+                      <Badge key={r} component="span" variant="light" color="red">
+                        {REASON_LABELS[r] ?? r}
+                      </Badge>
+                    ))}
+                  </span>
                 </a>
               </li>
-            );
-          })}
-        </ul>
-      )}
-    </main>
+            ))}
+          </Paper>
+        )}
+      </Stack>
+    </Stack>
   );
 }

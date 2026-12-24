@@ -1,63 +1,12 @@
-/* Black ink on poster paper. Red pencil, as on the original, is only used for things to review. */
+/* Only what Mantine does not cover: page layout, the results list and the lineage brackets. */
 :root {
-  color-scheme: light dark;
-  --paper: light-dark(#f4f3f1, #1b1b1d);
-  --sheet: light-dark(#fdfdfc, #252528);
-  --ink: light-dark(#1d1d20, #ecebe8);
-  --faded: light-dark(#5e5e64, #a9a8a6);
-  --rule: light-dark(#d2d1cd, #434347);
-  --pencil: light-dark(#b3261e, #ff9288);
-  font: 16px/1.5 "Trebuchet MS", "Lucida Grande", "Segoe UI", sans-serif;
-  color: var(--ink);
-  background: var(--paper);
-}
-
-*,
-*::before {
-  box-sizing: border-box;
+  --line: var(--mantine-color-gray-6);
 }
 
 body {
-  margin: 0;
+  background: var(--mantine-color-gray-0);
 }
 
-header,
-main {
-  max-width: 76rem;
-  margin-inline: auto;
-  padding-inline: 1.25rem;
-}
-
-header {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 1rem;
-  align-items: baseline;
-  padding-block: 1rem;
-  color: var(--faded);
-}
-
-header a {
-  font-size: 1.15rem;
-  font-weight: 700;
-  color: var(--ink);
-  text-decoration: none;
-}
-
-header .to-search {
-  margin-left: auto;
-  font-size: 1rem;
-  font-weight: 400;
-  text-decoration: underline;
-}
-
-main {
-  padding-block: 1rem 4rem;
-}
-
-h1,
-h2,
-p,
 ul,
 dl,
 dd {
@@ -69,198 +18,72 @@ ul {
   list-style: none;
 }
 
-h1 {
-  font-size: 1.9rem;
-  line-height: 1.15;
-  text-wrap: balance;
-}
-
-h2 {
-  font-size: 1rem;
-}
-
-a {
-  color: inherit;
-  text-underline-offset: 0.18em;
-  text-decoration-color: var(--faded);
-}
-
-a:hover {
-  text-decoration-thickness: 2px;
-}
-
-:focus-visible {
-  outline: 2px solid var(--ink);
-  outline-offset: 2px;
-}
-
 li,
-h1,
-p {
+h1 {
   overflow-wrap: anywhere;
 }
 
-.dates,
-.tally,
-.count {
-  font-variant-numeric: tabular-nums;
+.site-header {
+  background: var(--mantine-color-white);
+  border-bottom: 1px solid var(--mantine-color-gray-3);
 }
 
-.meta,
-.via,
-.none,
-.tally,
-.count,
-.results .dates {
-  color: var(--faded);
-  font-size: 0.9rem;
-}
-
-.doubt {
-  color: var(--pencil);
-  font-size: 0.9rem;
-}
-
-/* Search */
 .filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 20rem) auto;
+  gap: var(--mantine-spacing-md);
   align-items: end;
 }
 
-.field {
-  display: grid;
-  gap: 0.25rem;
-  min-width: 0;
-  max-width: 100%;
-}
-
-.field.grow {
-  flex: 1 1 20rem;
-}
-
-.field span {
-  font-size: 0.9rem;
-}
-
-.field input,
-.field select {
-  width: 100%;
-  height: 2.75rem;
-  padding: 0 0.75rem;
-  font: inherit;
-  color: inherit;
-  background: var(--sheet);
-  border: 1px solid var(--faded);
-  border-radius: 3px;
-}
-
-.field select {
-  max-width: 20rem;
-}
-
-.check {
-  display: flex;
-  gap: 0.5rem;
-  align-items: center;
-  height: 2.75rem;
-}
-
-.check input {
-  width: 1.15rem;
-  height: 1.15rem;
-  accent-color: var(--pencil);
-}
-
-.section-notes {
-  display: grid;
-  gap: 0.4rem;
-  max-width: 70ch;
-  margin-top: 1.5rem;
-}
-
-.count {
-  margin-block: 1.5rem 0.5rem;
-}
-
-.empty button {
-  padding: 0;
-  font: inherit;
-  color: inherit;
-  text-decoration: underline;
-  background: none;
-  border: 0;
-  cursor: pointer;
+/* Lines the switch up with the middle of the inputs. */
+.filters > :last-child {
+  padding-bottom: 0.5rem;
 }
 
 .results {
-  border-top: 1px solid var(--rule);
+  overflow: hidden;
+}
+
+.results li + li {
+  border-top: 1px solid var(--mantine-color-gray-2);
 }
 
 .results a {
-  display: grid;
-  padding: 0.55rem 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 1rem;
+  color: inherit;
   text-decoration: none;
-  border-bottom: 1px solid var(--rule);
 }
 
 .results a:hover {
-  background: var(--sheet);
+  background: var(--mantine-color-indigo-0);
 }
 
-.who {
+.results a:focus-visible {
+  outline-offset: -2px;
+}
+
+.reasons {
   display: flex;
   flex-wrap: wrap;
-  gap: 0 0.75rem;
-  align-items: baseline;
+  gap: 0.35rem;
 }
 
-.name {
-  font-weight: 700;
+.notes {
+  display: grid;
+  gap: 0.6rem;
 }
 
-/* Person: teachers on the left, students on the right, as the chart draws them */
+/* Person: teachers on the left, students on the right, as the chart draws them. */
 .lineage {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr);
   gap: 2rem;
   align-items: start;
-}
-
-.person {
-  display: grid;
-  gap: 0.75rem;
-  padding: 1.25rem;
-  background: var(--sheet);
-  border: 1px solid var(--rule);
-  border-radius: 3px;
-}
-
-.person section {
-  margin-top: 0.75rem;
-}
-
-.review {
-  padding-top: 0.75rem;
-  border-top: 2px solid var(--pencil);
-}
-
-.review h2 {
-  color: var(--pencil);
-}
-
-.review li {
-  display: grid;
-  margin-top: 0.5rem;
-}
-
-.review li span {
-  color: var(--faded);
-}
-
-.sections li {
-  margin-top: 0.25rem;
 }
 
 .links > ul {
@@ -270,18 +93,8 @@ p {
 .links li {
   position: relative;
   display: grid;
+  justify-items: start;
   padding: 0.35rem 0 0.35rem 1.75rem;
-}
-
-.links li a {
-  justify-self: start;
-  font-weight: 700;
-}
-
-.links .meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 0.75rem;
 }
 
 /* The bracket: a vertical line down the list with a tick to each name. */
@@ -292,7 +105,7 @@ p {
   left: 0;
   width: 1.25rem;
   content: "";
-  border-top: 2px solid var(--ink);
+  border-top: 2px solid var(--line);
 }
 
 .teachers li::after,
@@ -302,7 +115,7 @@ p {
   bottom: 0;
   left: 0;
   content: "";
-  border-left: 2px solid var(--ink);
+  border-left: 2px solid var(--line);
 }
 
 .links li:first-child::after {
@@ -327,11 +140,7 @@ p {
 }
 
 .legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 2rem;
-  margin-top: 2.5rem;
-  font-size: 0.9rem;
+  font-size: var(--mantine-font-size-sm);
 }
 
 .legend div {
@@ -340,7 +149,7 @@ p {
 }
 
 .legend dt {
-  border-bottom: 2px solid var(--ink);
+  border-bottom: 2px solid var(--line);
 }
 
 .legend dt.uncertain {
@@ -348,11 +157,7 @@ p {
 }
 
 .legend dt.unclear {
-  border-bottom: 3px dotted var(--ink);
-}
-
-.legend dd {
-  color: var(--faded);
+  border-bottom: 3px dotted var(--line);
 }
 
 /* On wide screens the teachers' bracket opens towards the person. */
@@ -362,15 +167,8 @@ p {
   }
 
   .teachers li {
+    justify-items: end;
     padding: 0.35rem 1.75rem 0.35rem 0;
-  }
-
-  .teachers li a {
-    justify-self: end;
-  }
-
-  .teachers .meta {
-    justify-content: end;
   }
 
   .teachers li::before,
@@ -381,6 +179,7 @@ p {
 }
 
 @media (max-width: 56rem) {
+  .filters,
   .lineage {
     grid-template-columns: minmax(0, 1fr);
   }
