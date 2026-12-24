@@ -1,0 +1,391 @@
+/* Black ink on poster paper. Red pencil, as on the original, is only used for things to review. */
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#f4f3f1, #1b1b1d);
+  --sheet: light-dark(#fdfdfc, #252528);
+  --ink: light-dark(#1d1d20, #ecebe8);
+  --faded: light-dark(#5e5e64, #a9a8a6);
+  --rule: light-dark(#d2d1cd, #434347);
+  --pencil: light-dark(#b3261e, #ff9288);
+  font: 16px/1.5 "Trebuchet MS", "Lucida Grande", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+*,
+*::before {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+header,
+main {
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  align-items: baseline;
+  padding-block: 1rem;
+  color: var(--faded);
+}
+
+header a {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+header .to-search {
+  margin-left: auto;
+  font-size: 1rem;
+  font-weight: 400;
+  text-decoration: underline;
+}
+
+main {
+  padding-block: 1rem 4rem;
+}
+
+h1,
+h2,
+p,
+ul,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: 1rem;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.18em;
+  text-decoration-color: var(--faded);
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+li,
+h1,
+p {
+  overflow-wrap: anywhere;
+}
+
+.dates,
+.tally,
+.count {
+  font-variant-numeric: tabular-nums;
+}
+
+.meta,
+.via,
+.none,
+.tally,
+.count,
+.results .dates {
+  color: var(--faded);
+  font-size: 0.9rem;
+}
+
+.doubt {
+  color: var(--pencil);
+  font-size: 0.9rem;
+}
+
+/* Search */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: end;
+}
+
+.field {
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.field.grow {
+  flex: 1 1 20rem;
+}
+
+.field span {
+  font-size: 0.9rem;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  height: 2.75rem;
+  padding: 0 0.75rem;
+  font: inherit;
+  color: inherit;
+  background: var(--sheet);
+  border: 1px solid var(--faded);
+  border-radius: 3px;
+}
+
+.field select {
+  max-width: 20rem;
+}
+
+.check {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  height: 2.75rem;
+}
+
+.check input {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--pencil);
+}
+
+.section-notes {
+  display: grid;
+  gap: 0.4rem;
+  max-width: 70ch;
+  margin-top: 1.5rem;
+}
+
+.count {
+  margin-block: 1.5rem 0.5rem;
+}
+
+.empty button {
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-decoration: underline;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.results {
+  border-top: 1px solid var(--rule);
+}
+
+.results a {
+  display: grid;
+  padding: 0.55rem 0.5rem;
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+}
+
+.results a:hover {
+  background: var(--sheet);
+}
+
+.who {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
+  align-items: baseline;
+}
+
+.name {
+  font-weight: 700;
+}
+
+/* Person: teachers on the left, students on the right, as the chart draws them */
+.lineage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.person {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+}
+
+.person section {
+  margin-top: 0.75rem;
+}
+
+.review {
+  padding-top: 0.75rem;
+  border-top: 2px solid var(--pencil);
+}
+
+.review h2 {
+  color: var(--pencil);
+}
+
+.review li {
+  display: grid;
+  margin-top: 0.5rem;
+}
+
+.review li span {
+  color: var(--faded);
+}
+
+.sections li {
+  margin-top: 0.25rem;
+}
+
+.links > ul {
+  margin-top: 0.75rem;
+}
+
+.links li {
+  position: relative;
+  display: grid;
+  padding: 0.35rem 0 0.35rem 1.75rem;
+}
+
+.links li a {
+  justify-self: start;
+  font-weight: 700;
+}
+
+.links .meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
+}
+
+/* The bracket: a vertical line down the list with a tick to each name. */
+.teachers li::before,
+.students li::before {
+  position: absolute;
+  top: 1.05rem;
+  left: 0;
+  width: 1.25rem;
+  content: "";
+  border-top: 2px solid var(--ink);
+}
+
+.teachers li::after,
+.students li::after {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  content: "";
+  border-left: 2px solid var(--ink);
+}
+
+.links li:first-child::after {
+  top: 1.05rem;
+}
+
+.links li:last-child::after {
+  bottom: calc(100% - 1.05rem - 2px);
+}
+
+.links li.uncertain::before {
+  border-top-style: dashed;
+}
+
+.links li.unclear::before {
+  border-top-style: dotted;
+  border-top-width: 3px;
+}
+
+.peers li {
+  padding-left: 0;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  margin-top: 2.5rem;
+  font-size: 0.9rem;
+}
+
+.legend div {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.legend dt {
+  border-bottom: 2px solid var(--ink);
+}
+
+.legend dt.uncertain {
+  border-bottom-style: dashed;
+}
+
+.legend dt.unclear {
+  border-bottom: 3px dotted var(--ink);
+}
+
+.legend dd {
+  color: var(--faded);
+}
+
+/* On wide screens the teachers' bracket opens towards the person. */
+@media (min-width: 56.01rem) {
+  .teachers {
+    text-align: right;
+  }
+
+  .teachers li {
+    padding: 0.35rem 1.75rem 0.35rem 0;
+  }
+
+  .teachers li a {
+    justify-self: end;
+  }
+
+  .teachers .meta {
+    justify-content: end;
+  }
+
+  .teachers li::before,
+  .teachers li::after {
+    right: 0;
+    left: auto;
+  }
+}
+
+@media (max-width: 56rem) {
+  .lineage {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .person {
+    order: -1;
+  }
+}
