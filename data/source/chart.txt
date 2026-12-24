@@ -1,0 +1,355 @@
+# Transcription of "Karateka Keizu" (Oriental Culture Chart #25), one block per numbered section.
+#
+#   == ID | title | era
+#   note: free text printed on the chart
+#   Teacher + Teacher > Student; Student     solid line
+#   Teacher ?> Student                       dashed line or "?" on the chart
+#   Teachers *> Students                     teachers boxed together, linked as a group
+#   Teacher <> Peer                          double-headed arrow
+#   Teacher ~> Student ## reason             a line is there, but it is unclear who it joins
+#   blurry: reason                           every name found only in this section is flagged
+#
+# A person is: Name [dates as printed] {affiliation or remark} !why the reading is uncertain
+# "…" stands for letters that cannot be read. Never fill them in from outside knowledge.
+# Names are spelled as printed. Spelling variants are merged in aliases.txt.
+
+== A-1 | Shuri-te / Shorin-ryu Keizu to about 1900 | A
+Wong Chung … !last word faded, perhaps Yao, Yan or Yoh > Chatan Yara [1740-1812]
+Kusanku [c. 1756] + Takahara Peichin [1683-1760] > Chatan Yara; Tode Sakugawa Kanga [1733-1815]; Kinjo Choken
+Tode Sakugawa Kanga > Sakugawa Kanki [1762-1843]; Makabe Choken [1769-1825]; Bushi Matsumura Sokon [1797-1889 or 1809-1901]; Chinen Yamagushiku [1797-1881] {aka Adaya Peichin; aka Aburaya Yamaki}; Matsumoto Peichin; Matsu Higa (Kojo?) [1760-1840]; Ginowan Donchi [c. 1770-c. 1842]; Ukuda Peichin
+Sakugawa Kanki + Makabe Choken ?> Bushi Matsumura Sokon
+Bushi Matsumura Sokon > Bushi Takemura; Bushi Ishimine Peichin [1835-1889]; Tawada Shinkazu [1853-1920?]; Kanagushiku Sanda [1829-1920]; Azato Anko [1827-1914]; Kiyuna Peichin [1845-1920]; Matsumura Nabe [1850-1933]; Kyan Chotoku [1870-1945]; Kyan Chofu [1835-1889]; Itosu Anko [1830-1915]; Hanashiro Chomo [1869-1945]; Yabu Kentsu [1863-1937]; Kuwae Ryusei [1858-1930]; Motobu Choyu [1865-1927]; Itarashiki Cho [1818-?]; Sakihara Peichin [1833-1918]; Chibana Chosho [1839-1919]
+Kiyuna Peichin + Matsumura Nabe > Soken Hohan [1889-1983]
+Kyan Chofu > Kyan Chotoku
+Itosu Anko > Hanashiro Chomo; Yabu Kentsu
+
+== A-2 | Tomari-te Keizu to about 1900 | A
+Makabe Choken [1769-1825] ?> Uku Gigo [1800-1850]
+Uku Gigo ?> Teruya Kise [1804-1864]
+Uku Gigo + Teruya Kise > Yamada Gikei [1835-1905]; Matsumora Kochiku [1814-1884]; Matsumora Kosaku [1829-1898]; Toguchi Kami [1835-1903]; Maeda Peichin Gicho [1826-1890]; Maeda Ginin [1840-1921]; Oyadomari Kokan [1827-1905]
+Anan ?> Yamada Gikei; Matsumora Kosaku; Oyadomari Kokan
+Matsumora Kosaku > Oshiro Chojo [1889-1930]; Matsumora Kousa [1840-1947]; Nakaema Seikichi [1866-1932]; Kaneshiro Kinin [1856-1897]; Sueyoshi Nio [1846-1920]; Kuba Koho [1870-1942]; Iha Kodatsu [1873-1928]; Yamazato Giki [1866-1898]; Higa Kamado [1871-1930]; Motobu Choki [1871-1945]; Kyan Chotoku [1870-1945]
+Maeda Peichin Gicho ?> Kyan Chotoku
+Oyadomari Kokan > Kyan Chotoku; Yamada Gishu [1866-1946]; Oyadomari Konin [1878-1933]; Oyadomari Kotsu [1874-1929]; Oyadomari Eiryo [1878-1926]; Henza Ryoji [1880-1938]
+
+== A-3 | The Nahate/Shorei-ryu Chinese Connection to about 1900 | A
+note: Names in the left column are Fujian Chinese; the rest are Okinawans.
+Ason {Fujian Chinese} > Nakaima Kenri [1819-1879 or 1850-1927?]; Sakiyama Seitoku [1819? or 1830-1914]
+Nakaima Kenri > Nakaima Kenchu [1856-1953 or 1867-1945]
+Sakiyama Seitoku > Kuniyoshi Shinkichi; Sakiyama Kamarei
+Pan Yuba {Fujian Chinese} ?> Ryuruko {Fujian Chinese; aka Liu Lukung}
+Ryuruko > Kanagushiku Machi; Higashionna (Higaonna) Kanryo [1853-1915]
+Higashionna (Higaonna) Kanryo > Yoshimura Chogi
+Wai Xinxian {Fujian Chinese} > Higashionna (Higaonna) Kanryo; Arakaki Seisho [1840-1918/20]; Senega Gien; Kogushiku Taitai [1837-1917]
+Arakaki Seisho > Higashionna (Higaonna) Kanryo
+Kogushiku Taitai <> Higashionna (Higaonna) Kanryo
+Iwah {Fujian Chinese} > Kogushiku Ise [1832-1891]; Kogushiku Kaho [1849-1928]; Maezato Ranho [1838-1904]
+Kogushiku Ise > Kogushiku Kaho; Kojo Saikyo [1873-1941]
+Kogushiku Taitai + Kogushiku Kaho ~> Kojo Saikyo ## the arrow from Kogushiku Ise crosses their shared line at this name
+Kogushiku Taitai + Kogushiku Kaho > Kojo Shuren [1883-1945]; Matsuda Tokusaburo [1877-1931]
+Matsuda Tokusaburo > Tongushi Kansaburo
+Maezato Ranho > Akamine Kaho
+Zhou Zhe He {Fujian Chinese} > Uechi Kanbum [1877-1948]
+
+== A-4 | Early Kogushiku (Kojo) Okinawan Keizu to about 1900 (Kojo to Kojo) | A
+Kogushiku (Kojo) Peichin (Matsuhiga?) [1760-1840] > Kojo Sai Shoei [1816-1906]
+Kojo Sai Shoei > Kojo Ise [1832-1891]; Kojo Taitai [1837-1917]
+Kojo Ise > Kojo Kaho [1849-1928]
+Kojo Ise + Kojo Kaho > Kojo Shuren [1883-1945]; Kojo Saikyo [1873-1941]
+Kojo Taitai > Kojo Saikyo
+
+== B-1 | Azato Anko and Itosu Anko | B
+Azato Anko [1827-1914] > Ogushiku (Oshiro) Chojo [1889-1930]; Azato (first son); Funakoshi Gichin [1868-1957]
+Azato (first son) ?> Yasuzato (Azato) Yoriyuki [1905-1976] {grandson; Shobukan}
+Itosu Anko [1830-1915] > Funakoshi Gichin; Gusukuma Shimpan [1890-1954]; Yabiku Moden [1882-1941]; Hanagushiku (Hanashiro) Chomo [1869-1945]; Nago Chomei; Tokuda Anbum [1886-1945]; Yamakawa Choran [1878-1941]; Chibana Chosin [1885-1969]; Soryoku Chotei; Kina Shosei [1882-1981]; Mabuni Kenwa [1888-1952]; Ogushiku (Oshiro) Chojo; Motobu Choki [1871-1944]; Yabu Kentsu [1863-1937]; Toyama Kanken [1888-1966]; Kudeken Kenyu [1869-1945] !given name blurred
+Ogushiku (Oshiro) Chojo > Maeshiro Chotoku [1909-1979]
+
+== B-2 | Bushi Ishimine Peichin | B
+Bushi Ishimine Peichin [1835-1889] > Kaneshima Shinbi [c. 1868-1921]
+Kaneshima Shinbi > Kaneshima Shinei [c. 1900]
+
+== B-3 | Motobu Choyu | B
+Motobu Choyu [1865-1927] > Uehara Seikichi; Motobu Chomo
+
+== B-4 | Yabu Kentsu | B
+Yabu Kentsu [1863-1937] > Miyazato Eiko; Taira Shinken; Gima Shinken; Shimabukuro Zenryo; Toyama Kanken; Kina Shosei
+Toyama Kanken > Nakasone Genwa
+
+== B-5 | Kyan Chotoku | B
+Kyan Chotoku [1870-1945] > Hisataka (Kudaka Seiki) Kori; Nakazato Joen; Shimabukuro Zenryo; Shimabukuro Taro; Shimabukuro Tatsuo; Shimabukuro Eizo; Chitose Tsuyoshi; Arakaki Ankichi; Nagamine Shoshin; Buni Okihara
+
+== B-6 | Ogushiku Chojo and Funakoshi Gichin | B
+Ogushiku Chojo [1889-1930] > Tokuyama Seiken; Maeshiro Chotoku; Toyama Kanken; Goya Eishin; Kinjo Hiroshi [1919-]; Funakoshi Gigo [1906-1945]
+Funakoshi Gichin [1868-1957] > Funakoshi Gigo; Shimoda Takeshi [-1934]; Ohtsuka Hironori {Wado-ryu}; Tanaka Hiroku; Obata Isao; Konishi Yasuhiro {Shindojinen-ryu/Ryobukai}; Egami Shigeru; Takagi Fusajiro; Takagi Masatomo; Noguchi Hiroshi; Ito Kimio; Nakayama Masatoshi; Hironishi Genshin; Okano Tomasaburo; Oyama Matsutatsu; Gima Shinken; Taira Shinken; Nishiyama Hidetaka; Kase Taiji; Yamada Tatsuo {Nippon Kempo}; Osamu Ozawa [1925-1998]; Sasaki Takashi; Miyata Minoru
+Obata Isao > Tanaka Hiroku
+
+== B-7 | Mabuni Kenwa | B
+Mabuni Kenwa [1888-1952] > Watanabe Katsu; Mabuni Kanei; Iwata Manjo; Kokuba Kosei; Sakagami Ryusho; Tani Chojiro; Mabuni Kenzo; Uechi Kanei {not Uechi-ryu's son}; Shiraishi Tsunetaka; Konishi Yasuhiro {Shindojinen-ryu/Ryobukai}; Inoue Motokatsu; Tomoyori Ryusei {Kenyu-ryu}; Sawayama Masaru {Nippon Kempo}
+
+== B-8 | Motobu Choki | B
+Motobu Choki [1871-1944] > Motobu Chomei {son}; Motobu Chosei {son}; Nakama Chozo [1899-1982]; Shimabukuro Tatuso; Shimabukuro Eizo; Kaneshima Shinsuke {Tozan-ryu}; Nagamine Shoshin; Miyahira Katsuya; Nakamura Shigeru; Konishi Yasuhiro; Ohtsuka Hironori; Inoue Motakatsu; Yamada Tatsuo {Nippon Kempo}; Kokuba Kosei
+
+== B-9 | Chibana Chosin | B
+Chibana Chosin [1885-1969] > Miyahira Katsuya [1918-]; Kinjo (Kanashiro) Kensei {Kushin-ryu}; Ishikawa Seitoku [1924-]; Arakaki Ankichi [1899-1929]; Nakama Chozo [1899-1982]
+
+== B-10 | Gusukuma Shimpan | B
+note: Ichikawa Horoku and Gusukuma Koshin are bracketed together as Shiroma Shimpan Shito-ryu.
+Gusukuma Shimpan [1890-1954] > Ogasawara Jiro {Sakugawa Koshiki Shorinji-ryu, Japan}; Iha Seikichi; Kaneshima Shinsuke; Tamae Hiroyasu; Ichikawa Horoku {Shiroma Shimpan Shito-ryu}; Gusukuma Koshin {Shiroma Shimpan Shito-ryu}; Kimura Kozan; Kiyuna Chosei; Ameku Jinsuke; Tokuyama Seiken [1900-]
+
+== B-11 | Hanashiro Chomo and Kuniyoshi Shinkichi | B
+Hanashiro Chomo [1869-1945] > Tokuyama Seiken [1900-]; Nakama Chozo [1899-1982]; Shimabukuro Zenryo [1904-1969]; Kinjo Hiroshi [1919-]; Nakamura Shigeru [1895-1969]
+Kuniyoshi Shinkichi > Nakamura Shigeru; Kuniyoshi Kamarei; Nakamura Heisaboro
+
+== B-12 | Matsumora Kosaku | B
+Matsumora Kosaku [1829-1898] > Oshiro Chojo [1889-1930]; Kuba Koho [1870-1942]; Iha Kotatsu [1873-1928]
+Kuba Koho > Nakamoto Kosei [1890-1967]
+Kyan Chotoku [1870-1945] + Motobu Choki [1871-1944] > Nagamine Shoshin [1907-1997]
+Iha Kotatsu > Kuba Chojin [1904-1989]; Iha Kosei [1891-1967]; Nakasone Seiyu [1893-1983]; Maeda Gisei [1899-1983]
+Iha Kotatsu ~> Nagamine Shoshin ## the line below Nagamine meets the top of this group, so the direction is unclear
+Iha Kotatsu ~> Toguchi Seijin [1895-1937]; Oyadomari Koko [1882-1908] ## the vertical line has a break above these two names
+Kuba Chojin > Yara Choi [1916-]
+
+== B-13 | Oyadomari Kokan | B
+Oyadomari Kokan [1827-1905] > Yamada Gishu [1866-1946]; Oyadomari Konin [1878-1933]; Oyadomari Kotsu [1874-1929]; Oyadomari Eiryo [1878-1938]; Kyan Chotoku [1870-1945]; Henza Ryoji [1880-1938]
+Oyadomari Kotsu > Hokama Seijun [1902-]; Hokama Seikichi [1895-]; Henza Ryosho [1901-]
+Oyadomari Eiryo > Henza Ryosho
+
+== B-14 | Gokenki | B
+Gokenki [1886-1940] {China/Okinawa} > Hanashiro Chomo; Sagara; Andaya (Andaniya) Seisho; Yabe; Medorima; Matayoshi Shimpo; Mabuni Kenwa; Kyoda Juhatsu; Soken Hohan; Kinjo Kana; Nakaima Kenko
+
+== B-15 | Uechi Kanbum | B
+Uechi Kanbum [1877-1948] > Tomoyose Ryuyu; Uehara Saburo; Akamine Kaei; Tamamura Susumu; Uechi Kanei [1911-1991]; Kishimoto Kazuo; Yamashiro Kata; Sakiyama Kazuo; Shimabuku Natsukichi; Atsugi Kazuo; Toyama Seiko
+
+== B-16 | Kojo Kaho and Kojo Ise | B
+Kojo Kaho > Kojo Shuren [1883-1945]; Kojo Saikyo [1873-1941]
+Kojo Ise > Kojo Saikyo
+Kojo Shuren + Kojo Saikyo > Kojo Kafu [1911-]
+
+== B-17 | Arakaki Seisho and Higashionna Kanryo | B
+Arakaki Seisho [1840-1918/1920?] > Toyama Kanken [1888-1966]; Chitose Tsuyoshi [1898-1984]; Mabuni Kenwa [1888-1952]; Higashionna Kanryo [1853-1915]; Funakoshi Gichin [1868-1957]
+Higashionna Kanryo > Nakamoto Seibun [1892-]; Gushimiyagushiku Hohitsu [1892-1966]; Miyagi Chojun [1888-1953]; Mabuni Kenwa; Gusukuma Koki; Kyoda Juhatsu [1887-1968]; Toyoma Kanken; Higa Seko [1898-1966]; Ura Soki [1895-]
+
+== B-18 | Miyagi Chojun | B
+Arakaki Ryuko [1875-1961] ?> Miyagi Chojun [1888-1953]
+Higashionna (Higaonna) Kanryo [1853-1915] > Miyagi Chojun; Higa Seko [1898-1966]
+Miyagi Chojun > Higa Seko; Miyazato Eiko [1915-1999]; Madambashi Keiyo; Yagi Meitoku; Kinjo Kame; Miyagi Takashi; Miyazato Ei'ichi [1922-1999]; Iha Koshin; Kina Seiko [1911-1994]; Tomoyori Ryusei; Itokasu Yoshie; Shinzato Jinan [1901-1945]; Yogi Jitsue [1912-]; Yamaguchi Gogen [1909-1989]; Sakiyama Tatsunori; Arakaki Shuichi; Shimabukuro Tatsuo; Shimabukuro Eizo; Nakaima Genkai [1909-1984]; Toguchi Seikichi [1917-1998]; Fukuchi Seko [1919-1975]; Kamiya Jensei [1894-1965] {Kobudo}
+Shinzato Jinan > Higa Yuchoku
+Yogi Jitsue > Yamaguchi Gogen
+Higa Seko > Toguchi Seikichi; Fukuchi Seko; Kamiya Jensei
+
+== C-1 | Chibana Shorin-ryu | C
+Itosu Anko [1830-1915] + Tawada Peichin [1853-1920?] > Chibana Chosin [1885-1969]
+Chibana Chosin > Nakamoto Masahi… !end of given name hidden by glare; Yamashita Tadashi; Nakazato Shugoro; Nakazato Akira; Miyahira Katsuya; Kinjo Kensei (Kaneshiro Kanemori); Higa Yuchoku [1910-1995]; Iha Kotaro; Nakama Chozo; Nakamura Ankichi; Shinzato Yoshihide {Brazil}
+Nakazato Shugoro > Yamashita Tadashi; Nakazato Minoru
+Miyahira Katsuya > Iha Seikichi
+Higa Yuchoku > Onaga Yoshimitsu; Iha Kotaro
+Nakama Chozo > Nakamura Ankichi
+
+== C-2 | Matsumura-ryu / Shorin-ryu | C
+Matsumura Sokon [1797-1889 or 1809-1901] > Nabe Matsumura [1850-1933?]
+Chikin Kraka > Komesu Ushi {Kobudo}
+Gokenki [1886-1940] {China/Okinawa} + Nabe Matsumura + Komesu Ushi + Kiyuna Peichin > Soken Hohan [1889-1983]
+Soken Hohan > Akamine Seiyu; Nishihira Kosei; Teruya Isamu; Yabiku Takaya; Kohama Jushin; Arakaki Seiki [1923-1986]; Kuda Yuichi [1928-1999]; Kise Fuse; Inoue Mitsuo; Nakazato Hideo; Nishime Jinjiro; Kikumura Hiroshi; Miyahira Takeshi; Osborne, Roy; Aguilar, Vincente Cruz; Hunnicutt, Tom; Shelton, David; Mauck, David
+Kise Fuse ?> Osborne, Roy; Aguilar, Vincente Cruz; Hunnicutt, Tom; Shelton, David; Mauck, David
+
+== C-3 | Kushin-ryu | C
+Chibana Chosin [1885-1969] > Kinjo Kensei (Kaneshiro Kanemori)
+Kinjo Kensei (Kaneshiro Kanemori) + Kaneshima Sannosuke > Shintaro Yoshizato
+
+== C-4 | Tozan-ryu | C
+Motobu Choki + Kyan Chotoku + Gusukuma Shimpan + Tokuyama Seiken > Kaneshima Shinsuke [1898-]
+Kaneshima Shinsuke > Kinjo Kyuyu
+
+== C-5 | Ishimine-ryu | C
+Matsumura Sokon [1797-1889 or 1809-1901] > Ishimine Peichin [1825-1889]
+Ishimine Peichin > Ishimine Shinbi [1868-1921]
+Ishimine Shinbi > Kaneshima Shinei [1900-]
+
+== C-6 | Shito-ryu | C
+blurry: lower half is out of focus
+Mabuni Kenwa [1888-1952] > Sakagami Ryusho [1915-1993] {Itosu-kai}; Mabuni Kenzo [1927] {Seito Shito-ryu}; Abe Hachiro !middle of given name faded; Tani Chojiro [1921-1998] {Shukokai Tani-ha}; Tsujikawa Yoshiaki {Shito-kai}; Iwata Manzo {Shito-kai}; Mabuni Kanei {Shito-kai}; Watanabe Katsu; Uechi Kanei {Okinawa}; Shiraishi Tsunetaka {Shiraishi-ha}; Tomoyori Ryusei {Kenyu-ryu}
+Mabuni Kenwa ?> Kuniba (Kokuba) Kosei [1891-1958] {Seishin-kai Motobu-ha Karate}
+Sakagami Ryusho > Tsumura Kei; Sawabe Shigeru; Suzuki Seiko; Sakagami Sadaaki; Demura Fumio
+Mabuni Kenzo > Shintani Mitsuhiro; Tanaka Toji; Tomioka Suehiro; Sakai Kazuo; Kitano Nobuyasu; Yoshida Juichi
+Tani Chojiro > Kusano Kenji; Kimura Shigeru; Fujiwara Katsumi; Nambu Yoshinao; Kawata; Takahara
+Iwata Manzo > Murayama Kunio {Mexico}; Iwata Genzo
+Iwata Manzo + Mabuni Kanei > Nigishi Yuichi !blurred, could be Negishi; Sakio Ken
+Kuniba (Kokuba) Kosei > Kuniba Shogo [1935-1992] {Seishinkai Motobu-ha Shito-ryu}; Hayashi Teruo {Hayashi-ha Shito-ryu}
+Kuniba Shogo > Kuniba Kotsuke {Motobu-ha Shito-ryu Kuniba-kai} !blurred, could be Kosuke; Kuniba Kozo {Motobu-ha Shito-ryu Kuniba-kai} !blurred; Tatsuo Kunio [d. 1999] {Seishinkai} !blurred, could be Tatsuno; Masuaki Minamide {Seishinkai} !blurred, could be Masaaki or Mazuaki
+Kuniba Shogo + Hayashi Teruo > Kotaka Chuzo {Kotaka-ha}
+Tomoyori Ryusei > Tomoyori Ryuchiro {Kenyu-ryu} !blurred, end of given name unclear
+
+== C-7 | Shindo-Jinen-ryu | C
+note: The digit in the section number is worn off. 7 is the only number missing from the C series.
+Motobu Choki + Mabuni Kenwa + Funakoshi Gichin > Konishi Yasuhiro […3-1983] {…obukan/Ryobukai} !start of birth year and of the first school name worn off
+Konishi Yasuhiro > Inoue Motokatsu {Yuishinkai}; Konishi Takehiro {Ryobukai}; Yamazaki Kiyoshi {Ryobukai, USA}
+
+== C-8A | JKA Shotokan | C
+blurry: whole section is out of focus
+note: Japan Karate Association Style. (Does not assume official contemporary membership status in JKA.)
+Funakoshi Gichin [1868-1957] > Takagi Masatomo; Nakayama Masatoshi [1913-1987]; Ito Kimio; Miyata Minoru; Kase Taiji {JKA Europe}; Nishiyama Hidetaka {USA}; Okazaki Teruyuki {USA} !given name blurred; Ozawa Osamu [1925-1998] {USA}
+Takagi Masatomo + Nakayama Masatoshi + Ito Kimio + Miyata Minoru + Kase Taiji + Nishiyama Hidetaka + Okazaki Teruyuki + Ozawa Osamu *> Shoji Hiroshi; Yamaguchi Toru; Asai Tetsukiko !blurred, could be Tetsuhiko; Mikami Takuyuki {USA} !blurred, could be Takayuki; Kanazawa Hirokazu {Shotokan Karate International Federation}; Sugiura Motokuni; Sugano Jun; Enoeda Keinosuke {Great Britain}; Shirai Hiroshi; Yaguchi Yukata; Oishi Takeshi; Tanaka Masahiko; Mori Masataka; Kisaka Katsuya; Ochi Hideki !blurred, could be Hideo; Ivan, Daniel {USA}; Fusaro, Robert {USA}; Koyama Shojiro; Sugiyama Shojiro; Schmidt, Stan {South Africa}
+
+== C-8B | Shotokai and other Shotokan | C
+note: Many of these practitioners took much of their training from Funakoshi Gigo.
+note: Obata was one of the founding members of the JKA. In the mid 1950s, he left, with several of the "Old Boys", to become independent.
+note: Daniel Ivan was a student of Obata Isao while Obata was with the JKA.
+Funakoshi Gichin [1868-1957] > Okano Tomasaburo {Kenkojuku Shotokan}; Takagi Fusajiro; Higuchi Kunio; Hironishi Genshin {Shotokai}; Egami Shigeru {Shotokai}; Noguchi Hiroshi {Shotokai}; Ohshima Tsutomu {USA}; Tanaka Hiroku; Obata Isao; Gima Shinken; Sasaki Takashi {Chidokan}; Tamio Takemori {Seikukan}
+Egami Shigeru > Miyamoto Tomoji; Aoki Hiroyuku {Shintaido}; Harada Mitsusuke {Europe}; Ihara Kiyoshi
+Noguchi Hiroshi > Ohshima Tsutomu
+Obata Isao > Tanaka Hiroku; Ivan, Daniel {USA}; Tabata Kazumi {USA}
+Gima Shinken > Higuchi Ikuo {Gima-ha Shoto-ryu}
+Sasaki Takashi > Miwa Mamoru {Tenshinkan}
+
+== C-9 | Wado-ryu | C
+note: Walter Todd: First American to study Karate in Japan after World War II.
+Funakoshi Gichin [1868-1957] + Motobu Choki [1871-1944] > Ohtsuka Hironori [1892-1982]
+Ohtsuka Hironori > Shintani Masaru {Canada}; Arakawa Toru; Ohtsuka Hironori II (Jiro); Bo Hideo; Suzuki Tatsuo {Great Britain}; Ajari Yoshiaki {USA}; Eriguchi Ei'ichi; Abe Hidetaka {USA}; Horiguchi Kenichi; Patterson, Cecil {USA}; Todd, Walter [1927-1999] {USA}
+
+== C-10 | Shudokan and derivatives | C
+note: Yun Byong-in: Listed in some records as head of the Kanbukan (the forerunner of Rembukai). Could this be the Geka Young (Yun) of the Rembukai lineage?
+Toyama Kanken [1888-1966] > Hatoyama Hiroshi; Hanaue Toshio [1930-1983]; Koyasu Michio {So-ryu}; Yun Byong-in [1918-]; Ichikawa Isao {Doshinkan}; Watanabe Ken'ichi; Onishi Eizo {Koeikan}; Takahashi Yoko; Ito Mikihiro; Ichiro Korishima; Taruzaki Takeo; Yoshikawa Hideo
+Yun Byong-in > Lee Nam Suk {Chungmu Kwan - Korea}; Park Chull-he {Kang Duk Kwan - Korea}
+Onishi Eizo > Kaloudis, Edward; Frost, Brian
+Takahashi Yoko > Todd, Walter [1927-1999]
+
+== C-11 | Motobu-ryu / Bugeikan / Gensei-ryu | C
+Motobu Choki [1870-1945] > Kokuba Kosei {Motobu-ha Seishinkai, Japan}; Motobu Chosei {Motobu-ryu Karate, Japan}; Motobu Chomei
+Motobu Choyu [1865-1927] > Uehara Seikichi [1904-] {Motobu-ryu Gotende/Okinawa}
+Uehara Seikichi > Motobu Chomei; Uehara Yoshio; Sakaguchi Kyofu; Kaneshiro Kentoku; Toma Shian; Chibana Ryoko; Higa Seitoku {Bugeikan}
+Toyoma Kanken [1888-1966] + Kishimoto Soko [1862-1945] > Higa Seitoku
+Nakama Chozo [1899-1966] ~> Higa Seitoku ## he sits inside the bracket but has no connecting line
+Bushi Takemura [b. about 1830] > Kishimoto Soko
+Kishimoto Soko > Shukumine Seiken {Genseiryu & Taido}
+Higa Seitoku > Araki Shingo; Higa Kiyohiko; Akamine Seiichi [1920-1995] {Shikan-ryu}
+Shukumine Seiken > Akamine Seiichi; Tosa Kunehiko {Gensei-ryu}; Takahashi Yoichi {Genwa-kai}; Kayama Norio {Ryounkai}
+
+== C-12 | "Kyan" Shorin-ryu | C
+blurry: whole section is out of focus
+Tokumine Peichin + Matsumora Kosaku + Maeda Peichin + Matsumura Sokon + Yara Peichin + Oyadomari Kokan + Kyan Chofu > Kyan Chotoku [1870-1945]
+Kyan Chotoku > Shimabuku Eizo [1925-] {Shobayashi-ryu}; Hisataka Kori [1907?-1988] {Japan; Shorinji-ryu Kenkokan} !years blurred; Shimabuku Zenryo [1908-1969] {Seibukan}; Nakazato Joen [1922-] {Shorinji-ryu}; Buni Okihara
+Shimabuku Eizo > Shimabuku Eiko; Inamine Seijin {Ryukyu Shorin-ryu Karatedo Kyokai}; Matsuni !blurred; Pearson, Sam; Gneck, Anthony !blurred
+Hisataka Kori > Hisataka Kukan !blurred; Watanabe Shunji !blurred
+Shimabuku Zenryo > Shimabuku Zenpo {Seibukan}; Maeshiro Shuzen; Shimabuku Zenji {Chintokan}; Tamotsu Isamu {Japan; Shorinji-ryu Renshinkan}; Toma Seiki; Dailey, Walter; Tamei Yoshin !blurred; Takae, Edward !blurred
+Maeshiro Shuzen > Kochi Katsuaki {Chubu Shorin-ryu} !blurred; Kise Fuse
+Toma Seiki > Toma Shian {Seidokan}
+Buni Okihara > Nakama Haruku !blurred
+Nakama Haruku > Mukai Masahiro
+
+== C-13 | Orthodox (Preserved Old-Style) Tomarite | C
+Iha Kodatsu [1873-1928] > Kuba Chojin [1904-1989]; Nakasone Seiyu [1893-1983]
+Kuba Chojin > Yara Choi [1916-]
+Nakasone Seiyu > Tokashiki Iken [1938-] {Gohakukai}
+
+== C-14 | Matsubayashi-ryu | C
+note: Nakamura Seigi and Kishaba Chokei are bracketed together as Kishibajuku Shorin-ryu.
+Kyan Chotoku + Shimabuku Taro + Arakaki Ankichi + Kuba Chojin + Motobu Choki > Nagamine Shoshin [1907-1997]
+Iha Kodatsu > Kuba Chojin
+Nagamine Shoshin > Shinzato Katsuhiko; Kinjo Kaoru; Omine Chotoku; Kushi Jokei; Miyagi Seiyei; Kyan Shinei; Nagamine Takayoshi; Suji Ken'ichi; Rentaro Chuma; Ueshiro Ansei; Takami Harumi; Kiokawa Takashi; Koza Shoshin; Wax, James !last letter unclear, could be Way; Makishi Yasuharu; Nakamura Seigi [1913-1999] {Kishibajuku Shorin-ryu}; Kishaba Chokei {Kishibajuku Shorin-ryu}
+
+== C-15 | Chito-ryu | C
+Hanashiro Chomo [1869-1945] + Arakaki Seisho [1840-1918/20] + Kyan Chotoku [1870-1945] > Chitose Tsuyoshi [1898-1984]
+Motobu Choyu [1865-1927] ~> Chitose Tsuyoshi ## the line has a gap: either dashed on purpose or a printing flaw
+Chitose Tsuyoshi > Nakahara Shigeo; Shirohama Ichiro; Higashi, Shane; Tsuruoka Masami; Yamamoto … !given name completely hidden by glare in every photo; Chitose Yasuhiro (Tsuyoshi Chitose II); Dometrich, William; Tashiro Tsutomu; Inomoto Masaru; Akutagawa, David; Morita, Tommy
+
+== C-16 | Renbukai (Rembukai) | C
+note: Okamoto and Nakamura: originally from judo and kendo. Koide: originally from Shotokan karate.
+Geka Yung + Tamae Hiroyasu > Okamoto M… !given name mostly hidden by glare, perhaps Mamoru or Minoru; Nakamura Norio; Koide Masayuki
+
+== C-17 | Isshin-ryu | C
+Taira Shinken [1898-1970] + Motobu Choki [1871-1944] + Yabiku Moden [1878-1945] + Kyan Chotoku [1870-1945] + Miyagi Chojun [1888-1953] > Shimabukuro Tatsuo [1908-1975]
+Shimabukuro Tatsuo > …neshi Eiko !start of surname hidden by glare, perhaps Kaneshi; Sm…ley, Art !middle of surname hidden by glare, perhaps Smiley; Uezo Angi; Kinjo Chinsaku; Shimabukuro Kichiro; Yoshizato Yoneo; Tengan Yoshiji; Kinjo Masao; Long, Herold; Armstrong, Steven; Mitchum, Steven; Nagle, Don; Bohan, Don !stained, could be Boban; Van Lenten, Frank; Smith, Harry; Advincula, A.J.
+Nagle, Don > Bohan, Don
+
+== C-18 | Goju-ryu | C
+Miyagi Chojun [1888-1953] > Higa Seko [1898-1966]; Fukuchi Seiko [1919-1975]; Madambashi Keiyo [1896-1983]; Toguchi Seikichi [1917-1998]; Shinzato Jinan [1900-1945]; Yagi Meitoku [1912-]; Kinjo Kame; Miyazato Ei'ichi [1922-1999]; Miyagi An'ichi [1931-]; Iha Koshin [1925-]; Yogi Jutsuei [1912-]; Yamaguchi Gogen [1909-1989] {Japan}; Kina Seiko [1911-1994]; Miyazato Eiko [1915-1999] {Koho-ryu}; Miyagi (Takashi) Kei [1919-] {Japan}
+Higa Seko > Takamine Choboku; Higa Seikichi; Izumigawa Kanki [?-1966] {Japan}; Hokama Tetsuhiro; Fukuchi Seiko; Toguchi Seikichi
+Izumigawa Kanki > Akamine Seiichi [1920-1995] {Shikan-ryu}; Izumigawa Hirofumi; Ichikawa Sosui; Ivan, Daniel
+Ichikawa Sosui > Suzuki Masafumi [1929-1991]; Otsuka Takahiko {Goju Kensha}
+Fukuchi Seiko > Hokama Tetsuhiro; Fukuchi Isao; Tokashiki Iken
+Toguchi Seikichi > Van Lenten, Frank; White, Thomas S.; Kanei Katsuyoshi; Roseberry, John; Toguchi Seki; Tamano Toshio; Shinjo Masanobu [1937-1993]
+Yagi Meitoku > Shinjo Masanobu; Yagi Meitetsu; Yagi Meitatsu; Mirakian, Anthony; Tamaki Yushun
+Kinjo Kame > Sakihama Seijiro {Jugoshizen-ryu}
+Miyazato Ei'ichi > Kai Kuniyuki; Uehara Kou; Chinen Teruo; Higaonna Morio
+Miyagi An'ichi > Higaonna Morio
+Yogi Jutsuei ?> Yamaguchi Gogen
+Yamaguchi Gogen > Yamamoto Gonnohoye; Ujita Shozo {JKF Gojikai}; Tada Sago; Yamaguchi Norimi (Gosei); Yamaguchi Kishio (Gosen); Yamaguchi Hirofumi (Goshi); Yamaguchi Wakako (Gokyoku); Uchiage Kenzo; Ivan, Daniel; Kurosaki Kenji; Oyama Masutatsu {Kyokushinkai}; So Neichu; Urban, Peter; Kisaki Tomoharu {Yuishinkai}; Tasaki Tsuji {Seiwa-kai}; Kagawa Haruyoshi
+Oyama Masutatsu > Kurosaki Kenji
+So Neichu > Oyama Masutatsu; Yashiro Shizuo
+
+== C-19 | Okinawa Kenpo Karate | C
+note: The four teachers are printed by surname only.
+blurry: right-hand column is out of focus
+Higashionna + Kuniyoshi + Yabu + Hanashiro > Nakamura Shigeru [1895-1970]
+Nakamura Shigeru > Kina Toshimitsu !blurred; Odo Seikichi; Nakamura Taketo; Oyata Seiyu; Higa Tenyuki !blurred, could be Teruyuki; Maehara Seijiro
+
+== C-20 | Later Kojo-ryu | C
+Kojo Shuren [1883-1945] + Kojo Saikyo [1873-1941] > Kojo Kafu [1910-]
+Kojo Kafu > Hayashi Shingo; Kojo Shigeru [1914-1993]; Kojo Tatsumi
+Kojo Shigeru > Itamai Seiji; Kojo Yoshiaka
+
+== C-21 | Uechi-ryu | C
+note: Konan-ryu was originally known by its Chinese-derived pronunciation Pangainun-ryu (and some still refer to it as such). There are now several different Konan-ryu organizations.
+Uechi Kanbum [1877-1948] > Tomoyose Ryuyu; Akamine Kaei; Uechi Kanei [1911-1991]; Toyama Seiko
+Uechi Kanei > Nakahodo Tsutomu {Shohei-ryu}; Tomoyose Ryuko {Shohei-ryu}; Minowa Katsuhiko; Takahara Nobunori; Arashiro Seiyu; Takamiyagi Shigeru {Shohei-ryu}; Uechi Kanmei; Kinjo Takashi {Konan-ryu}; Itokazu Seisho {Konan-ryu}; Maeshiro Shusei {Konan-ryu}; Itokazu Seiki {Konan-ryu}; Tomoyose Ryokichi; Thompson, James; Komesu Kiyomatsu; Mattson, George
+Itokazu Seisho > Kinjo Takashi
+
+== C-22 | Ryuei-ryu | C
+Nakaima Kenri [1819-1875 or 1850-1927] > Nakaima Kenchi [1856-1953 or 1867-1945]
+Nakaima Kenchi > Nakaima Kenko [1911-1994]
+Nakaima Kenko > Nakaima Kenji; Hayashi Teruo; Sakumoto Tsugeo; Nakaima Kengo; Kinjo Takeyuki; Arashiro Tomohiro; Kuniyoshi Tsutomu
+
+== C-23 | To'on-ryu | C
+Kyoda Juhatsu [1887-1968] > Miyazato Eiko [1915-1999] {Koho-ryu}; Kanzaki Shigekazu [1898-1966]; Kanzaki Shigeru; Kyoda Juko (Shigemitsu) [1926-1983]; …aha Choko [1…01-1984] !start of surname and part of birth year hidden by glare; Onishi Eizo {Koeikan}; Murakami Katsumi
+Kanzaki Shigekazu > Kanzaki Shigeru
+
+== D-1 | Yamani-Chinen-ryu | D
+note: Everyone in this line of descent does not (or did not) represent or promote the so-called "official organization" or "system" of Yamani-Chinen-ryu. Some obviously appear on other keizu and, as such, Yamani-ryu is only one influence on their overall knowledge base.
+Kusanku [c. 1750] > Tode Sakugawa [1733-1815]; Chatan Yara [1740-1812]
+Tode Sakugawa > Ginowan Donchi [1770-1842]; Chinen Andaya Yamagushiku [1797-1881] {aka Chinen Peichin; aka Aburaya Yamaki}
+Chinen Andaya Yamagushiku > Tawada Shinkazu; Ufuchiku Kanagushiku Sanda [1829-1920]; Chinen Sanda (Yamani-Chinen) [1852-1925]
+Chatan Yara > Soeishi Yoshiyuki (Kiyoko) [1762-1826]
+Soeishi Yoshiyuki (Kiyoko) > Chinen Shichiyanaka [1780-1841]
+Chinen Shichiyanaka > Chinen Sanda (Yamani-Chinen)
+Chinen Sanda (Yamani-Chinen) > Akamine Yohei; Higa Seichin; Higa Kisuke [1904-1989]; Yabiku Moden [1878-1945]; Ogushiku (Oshiro) Chojo [1889-1930]; Chinen Masami [1888-1978]
+Ogushiku (Oshiro) Chojo > Toma Shiki; Izumigawa Kantoku; Oshiro Choryo; Tokuyama Seiken [1900-]; Maeshiro Chotoku [1909-1979]; Kinjo Hiroshi [1918-] {Japan}
+Chinen Masami > Nakazato Shugoro [1921-] {Shorin-ryu}; Higa Seitoku [1921-] {Bugeikan}; Kishaba Chogi [1934-] {Yamani-ryu}; Kochinda Saburo [1902-1998] {Yamani-ryu}
+Kishaba Chogi > Shinzato Katsuhiko
+
+== D-2 | Taira Shinken Kobujutsu | D
+Tawada Peichin [1853-1920] + Kanagushiku Sanda [1829-1920] + Yamani Chinen [1852-1925] > Yabiku Moden [1878-1945]; Higa Kisuke [1904-1989]; Higa Seichiro; Ogushiku (Oshiro) Chojo [1889-1930]
+Yabiku Moden + Mabuni Kenwa [1888-1952] + Kanegawa Gimu [1862-1921] + Kamiya Jensei [1894-1964] > Taira Shinken [1898-1970]
+Taira Shinken > Shimabuku Tatsuo [1908-1975] {Okinawa}; Sakagami Ryusho [1915-1993] {Japan}; Demura Fumio {USA}; Yagi Meitoku [1910-] {Okinawa}; Nagaishi Fumio; Minowa Katsuhiko; Izumigami Kanki; Akamine Eisuke [1924-1999] {Okinawa}; Kinjo Kazufumi; Shimabuku Eizo {Okinawa}; Taira Isamu; Inoue Motokotsu [1918-1993] {Japan}; Hayashi Teruo {Japan}; Nakamoto Masahiro [1938-] {Okinawa}; Nakasone Koshin
+Sakagami Ryusho > Demura Fumio
+Higa Kisuke + Higa Seichiro > Akamine Eisuke
+Akamine Eisuke > Akamine Hiroshi {Okinawa}; Herbst, Devorah (Dometrich) {USA}
+Inoue Motokotsu > Inoue Kishio
+Ogushiku (Oshiro) Chojo > Maeshiro Chotoku [1909-1979]
+Maeshiro Chotoku > Nakamoto Masahiro
+
+== D-3 | Matayoshi Kobujutsu | D
+blurry: small text is out of focus
+Gushikawa Tairagua [1870-1924] {aka Higa, Agena Chokubo} !given name and aka blurred > Jitode Moshigua {Ire Okina}; Matayoshi Shinko [1888-1947]; Ire Matsutaro
+Matayoshi Shinchin + Jitode Moshigua > Matayoshi Shinko
+Matayoshi Shinko > Kakuzo Michio [1916-] !blurred, could be Kakazu; Matayoshi Shinpo [1921-1998]
+Kakuzo Michio > Odo Seikichi [1927-]; Matayoshi Shinpo
+Matayoshi Shinpo > Odo Seikichi; Hokama Tetsuhiro {Kenshikai Goju-ryu}; Kanamura Konshin !given name blurred; Kinjo Takashi {Konan-ryu}; Kanei Katsuyoshi {Jinbukan Goju-ryu}; Itokazu Seisho {Konan-ryu}; Yamashiro Kenichi; Gakiya Yoshiaki; Yamashita Tadashi {Shorin-ryu}
+
+== D-4 | Ufuchiku-den Kobujutsu | D
+blurry: whole section is out of focus
+note: (D-4, D-5) Kobudo kata and technical theory from Nakaima and Kuniyoshi sources are not restricted to the above groups, but are also found in other karate schools of various styles, especially in some Shorin-ryu factions and in Hayashi-ha Shito-ryu (Kenshin-ryu Kobudo): The Sai kata of Kuniyoshi lineage are the same kata as in Ryuei-ryu, causing some to speculate that Kuniyoshi may have influenced the Nakaima (or vice versa).
+Matsumura Sokon [1809-1901?] + Chinen Peichin [1797-1881] > Ufuchiku Kanagushiku Sanda [1829-1920]
+Ufuchiku Kanagushiku Sanda > Yabiku Moden [1878-1945]; Takahashi Saburo; Kina Shosei [1882-1981]
+Takahashi Saburo > Isa Kaisho
+Kina Shosei > Isa Kaisho; Moy, James {USA} !surname blurred, could be May; Kina Masanobu [1925-1979]; Kyan Shinei; Izumigawa Kantoku; Oshiro Choryo; Kinjo Seiko [1936-] !given name blurred
+
+== D-5 | Nakaima / Kuniyoshi Kobujutsu | D
+blurry: whole section is out of focus
+note: Nakaima Kenri and Sakiyama are linked to "(Chinese sources)". Kuniyoshi Shinkichi is also linked to "(Okinawan sources)".
+Nakaima Kenri [b. 1819 or 1850?] > Nakaima Kenchu [1856-1953 or 1867-1945]
+Nakaima Kenchu > Nakaima Kenko [1911-1994] {Ryuei-ryu Karate and Kobudo}
+Nakaima Kenko > Hayashi Teruo {Kenshin-ryu Kobudo, Japan}; Arashiro Tomohiro; Sakumoto Tsugeo; Kinjo Takeyuki; Nakaima Kenji; Kuniyoshi Tsutomu; Nakaima Kengo
+Sakiyama Kitoku [b. 1819 or 1830?] > Kuniyoshi Shinkichi
+Kuniyoshi Shinkichi ?> Nakaima Kenchu
+Kuniyoshi Shinkichi > Nakamura Heisaburo [1894-197…] !last digit of death year unreadable
+Nakamura Heisaburo > Miyagi Masakazu {Honshin Karate and Kobudo} !blurred

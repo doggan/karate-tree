@@ -1,0 +1,201 @@
+id,type,person,other,style,section,detail
+questioned_on_chart:sakugawa-kanki:matsumura-sokon:A-1,questioned_on_chart,sakugawa-kanki,matsumura-sokon,,A-1,dashed line or question mark on the chart
+questioned_on_chart:makabe-choken:matsumura-sokon:A-1,questioned_on_chart,makabe-choken,matsumura-sokon,,A-1,dashed line or question mark on the chart
+questioned_on_chart:makabe-choken:uku-gigo:A-2,questioned_on_chart,makabe-choken,uku-gigo,,A-2,dashed line or question mark on the chart
+questioned_on_chart:uku-gigo:teruya-kise:A-2,questioned_on_chart,uku-gigo,teruya-kise,,A-2,dashed line or question mark on the chart
+questioned_on_chart:anan:yamada-gikei:A-2,questioned_on_chart,anan,yamada-gikei,,A-2,dashed line or question mark on the chart
+questioned_on_chart:anan:matsumora-kosaku:A-2,questioned_on_chart,anan,matsumora-kosaku,,A-2,dashed line or question mark on the chart
+questioned_on_chart:anan:oyadomari-kokan:A-2,questioned_on_chart,anan,oyadomari-kokan,,A-2,dashed line or question mark on the chart
+questioned_on_chart:maeda-peichin-gicho:kyan-chotoku:A-2,questioned_on_chart,maeda-peichin-gicho,kyan-chotoku,,A-2,dashed line or question mark on the chart
+questioned_on_chart:pan-yuba:ryuruko:A-3,questioned_on_chart,pan-yuba,ryuruko,,A-3,dashed line or question mark on the chart
+connection_unclear:kojo-taitai:kojo-saikyo:A-3,connection_unclear,kojo-taitai,kojo-saikyo,,A-3,the arrow from Kogushiku Ise crosses their shared line at this name
+connection_unclear:kojo-kaho:kojo-saikyo:A-3,connection_unclear,kojo-kaho,kojo-saikyo,,A-3,the arrow from Kogushiku Ise crosses their shared line at this name
+questioned_on_chart:azato-first-son:yasuzato-azato-yoriyuki:B-1,questioned_on_chart,azato-first-son,yasuzato-azato-yoriyuki,,B-1,dashed line or question mark on the chart
+connection_unclear:iha-kodatsu:nagamine-shoshin:B-12,connection_unclear,iha-kodatsu,nagamine-shoshin,,B-12,"the line below Nagamine meets the top of this group, so the direction is unclear"
+connection_unclear:iha-kodatsu:toguchi-seijin:B-12,connection_unclear,iha-kodatsu,toguchi-seijin,,B-12,the vertical line has a break above these two names
+connection_unclear:iha-kodatsu:oyadomari-koko:B-12,connection_unclear,iha-kodatsu,oyadomari-koko,,B-12,the vertical line has a break above these two names
+questioned_on_chart:arakaki-ryuko:miyagi-chojun:B-18,questioned_on_chart,arakaki-ryuko,miyagi-chojun,,B-18,dashed line or question mark on the chart
+questioned_on_chart:kise-fuse:osborne-roy:C-2,questioned_on_chart,kise-fuse,osborne-roy,,C-2,dashed line or question mark on the chart
+questioned_on_chart:kise-fuse:aguilar-vincente-cruz:C-2,questioned_on_chart,kise-fuse,aguilar-vincente-cruz,,C-2,dashed line or question mark on the chart
+questioned_on_chart:kise-fuse:hunnicutt-tom:C-2,questioned_on_chart,kise-fuse,hunnicutt-tom,,C-2,dashed line or question mark on the chart
+questioned_on_chart:kise-fuse:shelton-david:C-2,questioned_on_chart,kise-fuse,shelton-david,,C-2,dashed line or question mark on the chart
+questioned_on_chart:kise-fuse:mauck-david:C-2,questioned_on_chart,kise-fuse,mauck-david,,C-2,dashed line or question mark on the chart
+questioned_on_chart:mabuni-kenwa:kuniba-kokuba-kosei:C-6,questioned_on_chart,mabuni-kenwa,kuniba-kokuba-kosei,,C-6,dashed line or question mark on the chart
+connection_unclear:nakama-chozo:higa-seitoku:C-11,connection_unclear,nakama-chozo,higa-seitoku,,C-11,he sits inside the bracket but has no connecting line
+connection_unclear:motobu-choyu:chitose-tsuyoshi:C-15,connection_unclear,motobu-choyu,chitose-tsuyoshi,,C-15,the line has a gap: either dashed on purpose or a printing flaw
+questioned_on_chart:yogi-jitsue:yamaguchi-gogen:C-18,questioned_on_chart,yogi-jitsue,yamaguchi-gogen,,C-18,dashed line or question mark on the chart
+questioned_on_chart:kuniyoshi-shinkichi:nakaima-kenchu:D-5,questioned_on_chart,kuniyoshi-shinkichi,nakaima-kenchu,,D-5,dashed line or question mark on the chart
+reading_unclear:abe-hachiro:C-6,reading_unclear,abe-hachiro,,,C-6,middle of given name faded
+dates_conflict:arakaki-seisho,dates_conflict,arakaki-seisho,,,,1840-1918/20 / 1840-1918/1920?
+reading_unclear:asai-tetsukiko:C-8A,reading_unclear,asai-tetsukiko,,,C-8A,"blurred, could be Tetsuhiko"
+reading_unclear:bohan-don:C-17,reading_unclear,bohan-don,,,C-17,"stained, could be Boban"
+blurry_area:dailey-walter:C-12,blurry_area,dailey-walter,,,C-12,whole section is out of focus
+blurry_area:enoeda-keinosuke:C-8A,blurry_area,enoeda-keinosuke,,,C-8A,whole section is out of focus
+blurry_area:fujiwara-katsumi:C-6,blurry_area,fujiwara-katsumi,,,C-6,lower half is out of focus
+blurry_area:fusaro-robert:C-8A,blurry_area,fusaro-robert,,,C-8A,whole section is out of focus
+blurry_area:gakiya-yoshiaki:D-3,blurry_area,gakiya-yoshiaki,,,D-3,small text is out of focus
+dates_unclear:ginowan-donchi,dates_unclear,ginowan-donchi,,,,c. 1770-c. 1842 / 1770-1842
+reading_unclear:gneck-anthony:C-12,reading_unclear,gneck-anthony,,,C-12,blurred
+reading_unclear:gushikawa-tairagua:D-3,reading_unclear,gushikawa-tairagua,,,D-3,given name and aka blurred
+blurry_area:hanashiro:C-19,blurry_area,hanashiro,,,C-19,right-hand column is out of focus
+reading_unclear:higa-tenyuki:C-19,reading_unclear,higa-tenyuki,,,C-19,"blurred, could be Teruyuki"
+blurry_area:higashionna:C-19,blurry_area,higashionna,,,C-19,right-hand column is out of focus
+reading_unclear:hisataka-kori:C-12,reading_unclear,hisataka-kori,,,C-12,years blurred
+dates_unclear:hisataka-kori,dates_unclear,hisataka-kori,,,,1907?-1988
+reading_unclear:hisataka-kukan:C-12,reading_unclear,hisataka-kukan,,,C-12,blurred
+blurry_area:inamine-seijin:C-12,blurry_area,inamine-seijin,,,C-12,whole section is out of focus
+blurry_area:ire-matsutaro:D-3,blurry_area,ire-matsutaro,,,D-3,small text is out of focus
+blurry_area:isa-kaisho:D-4,blurry_area,isa-kaisho,,,D-4,whole section is out of focus
+dates_conflict:ishimine-peichin,dates_conflict,ishimine-peichin,,,,1835-1889 / 1825-1889
+dates_unclear:itarashiki-cho,dates_unclear,itarashiki-cho,,,,1818-?
+blurry_area:iwata-genzo:C-6,blurry_area,iwata-genzo,,,C-6,lower half is out of focus
+dates_unclear:izumigawa-kanki,dates_unclear,izumigawa-kanki,,,,?-1966
+blurry_area:jitode-moshigua:D-3,blurry_area,jitode-moshigua,,,D-3,small text is out of focus
+reading_unclear:kakuzo-michio:D-3,reading_unclear,kakuzo-michio,,,D-3,"blurred, could be Kakazu"
+dates_conflict:kamiya-jensei,dates_conflict,kamiya-jensei,,,,1894-1965 / 1894-1964
+reading_unclear:kanamura-konshin:D-3,reading_unclear,kanamura-konshin,,,D-3,given name blurred
+blurry_area:kanazawa-hirokazu:C-8A,blurry_area,kanazawa-hirokazu,,,C-8A,whole section is out of focus
+dates_unclear:kaneshima-shinbi,dates_unclear,kaneshima-shinbi,,,,c. 1868-1921
+dates_conflict:kaneshima-shinei,dates_conflict,kaneshima-shinei,,,,c. 1900 / 1900-
+blurry_area:kawata:C-6,blurry_area,kawata,,,C-6,lower half is out of focus
+blurry_area:kimura-shigeru:C-6,blurry_area,kimura-shigeru,,,C-6,lower half is out of focus
+blurry_area:kina-masanobu:D-4,blurry_area,kina-masanobu,,,D-4,whole section is out of focus
+reading_unclear:kina-toshimitsu:C-19,reading_unclear,kina-toshimitsu,,,C-19,blurred
+dates_conflict:kinjo-hiroshi,dates_conflict,kinjo-hiroshi,,,,1919- / 1918-
+reading_unclear:kinjo-seiko:D-4,reading_unclear,kinjo-seiko,,,D-4,given name blurred
+blurry_area:kisaka-katsuya:C-8A,blurry_area,kisaka-katsuya,,,C-8A,whole section is out of focus
+blurry_area:kitano-nobuyasu:C-6,blurry_area,kitano-nobuyasu,,,C-6,lower half is out of focus
+reading_unclear:kochi-katsuaki:C-12,reading_unclear,kochi-katsuaki,,,C-12,blurred
+dates_conflict:kojo-kafu,dates_conflict,kojo-kafu,,,,1911- / 1910-
+reading_unclear:konishi-yasuhiro:C-7,reading_unclear,konishi-yasuhiro,,,C-7,start of birth year and of the first school name worn off
+dates_unclear:konishi-yasuhiro,dates_unclear,konishi-yasuhiro,,,,…3-1983
+blurry_area:kotaka-chuzo:C-6,blurry_area,kotaka-chuzo,,,C-6,lower half is out of focus
+blurry_area:koyama-shojiro:C-8A,blurry_area,koyama-shojiro,,,C-8A,whole section is out of focus
+reading_unclear:kudeken-kenyu:B-1,reading_unclear,kudeken-kenyu,,,B-1,given name blurred
+reading_unclear:kuniba-kotsuke:C-6,reading_unclear,kuniba-kotsuke,,,C-6,"blurred, could be Kosuke"
+reading_unclear:kuniba-kozo:C-6,reading_unclear,kuniba-kozo,,,C-6,blurred
+blurry_area:kuniba-shogo:C-6,blurry_area,kuniba-shogo,,,C-6,lower half is out of focus
+blurry_area:kuniyoshi:C-19,blurry_area,kuniyoshi,,,C-19,right-hand column is out of focus
+dates_conflict:kusanku,dates_conflict,kusanku,,,,c. 1756 / c. 1750
+blurry_area:kusano-kenji:C-6,blurry_area,kusano-kenji,,,C-6,lower half is out of focus
+dates_unclear:mabuni-kenzo,dates_unclear,mabuni-kenzo,,,,1927
+blurry_area:maeda-peichin:C-12,blurry_area,maeda-peichin,,,C-12,whole section is out of focus
+blurry_area:maehara-seijiro:C-19,blurry_area,maehara-seijiro,,,C-19,right-hand column is out of focus
+blurry_area:maeshiro-shuzen:C-12,blurry_area,maeshiro-shuzen,,,C-12,whole section is out of focus
+reading_unclear:masuaki-minamide:C-6,reading_unclear,masuaki-minamide,,,C-6,"blurred, could be Masaaki or Mazuaki"
+blurry_area:matayoshi-shinchin:D-3,blurry_area,matayoshi-shinchin,,,D-3,small text is out of focus
+blurry_area:matayoshi-shinko:D-3,blurry_area,matayoshi-shinko,,,D-3,small text is out of focus
+blurry_area:matayoshi-shinpo:D-3,blurry_area,matayoshi-shinpo,,,D-3,small text is out of focus
+dates_unclear:matsumura-nabe,dates_unclear,matsumura-nabe,,,,1850-1933 / 1850-1933?
+dates_conflict:matsumura-sokon,dates_conflict,matsumura-sokon,,,,1797-1889 or 1809-1901 / 1809-1901?
+reading_unclear:matsuni:C-12,reading_unclear,matsuni,,,C-12,blurred
+reading_unclear:mikami-takuyuki:C-8A,reading_unclear,mikami-takuyuki,,,C-8A,"blurred, could be Takayuki"
+reading_unclear:miyagi-masakazu:D-5,reading_unclear,miyagi-masakazu,,,D-5,blurred
+blurry_area:mori-masataka:C-8A,blurry_area,mori-masataka,,,C-8A,whole section is out of focus
+dates_conflict:motobu-choki,dates_conflict,motobu-choki,,,,1871-1944 / 1871-1945 / 1870-1945
+reading_unclear:moy-james:D-4,reading_unclear,moy-james,,,D-4,"surname blurred, could be May"
+blurry_area:mukai-masahiro:C-12,blurry_area,mukai-masahiro,,,C-12,whole section is out of focus
+blurry_area:murayama-kunio:C-6,blurry_area,murayama-kunio,,,C-6,lower half is out of focus
+dates_unclear:nakaima-kenchu,dates_unclear,nakaima-kenchu,,,,1856-1953 or 1867-1945
+dates_conflict:nakaima-kenri,dates_conflict,nakaima-kenri,,,,1819-1879 or 1850-1927? / 1819-1875 or 1850-1927 / b. 1819 or 1850?
+dates_conflict:nakama-chozo,dates_conflict,nakama-chozo,,,,1899-1982 / 1899-1966
+reading_unclear:nakama-haruku:C-12,reading_unclear,nakama-haruku,,,C-12,blurred
+reading_unclear:nakamoto-masahi:C-1,reading_unclear,nakamoto-masahi,,,C-1,end of given name hidden by glare
+reading_unclear:nakamura-heisaburo:D-5,reading_unclear,nakamura-heisaburo,,,D-5,last digit of death year unreadable
+dates_unclear:nakamura-heisaburo,dates_unclear,nakamura-heisaburo,,,,1894-197…
+dates_conflict:nakamura-shigeru,dates_conflict,nakamura-shigeru,,,,1895-1969 / 1895-1970
+blurry_area:nakamura-taketo:C-19,blurry_area,nakamura-taketo,,,C-19,right-hand column is out of focus
+blurry_area:nambu-yoshinao:C-6,blurry_area,nambu-yoshinao,,,C-6,lower half is out of focus
+reading_unclear:nigishi-yuichi:C-6,reading_unclear,nigishi-yuichi,,,C-6,"blurred, could be Negishi"
+reading_unclear:ochi-hideki:C-8A,reading_unclear,ochi-hideki,,,C-8A,"blurred, could be Hideo"
+blurry_area:odo-seikichi:C-19,blurry_area,odo-seikichi,,,C-19,right-hand column is out of focus; small text is out of focus
+blurry_area:oishi-takeshi:C-8A,blurry_area,oishi-takeshi,,,C-8A,whole section is out of focus
+reading_unclear:okamoto-m:C-16,reading_unclear,okamoto-m,,,C-16,"given name mostly hidden by glare, perhaps Mamoru or Minoru"
+reading_unclear:okazaki-teruyuki:C-8A,reading_unclear,okazaki-teruyuki,,,C-8A,given name blurred
+dates_conflict:oyadomari-eiryo,dates_conflict,oyadomari-eiryo,,,,1878-1926 / 1878-1938
+blurry_area:oyata-seiyu:C-19,blurry_area,oyata-seiyu,,,C-19,right-hand column is out of focus
+blurry_area:pearson-sam:C-12,blurry_area,pearson-sam,,,C-12,whole section is out of focus
+blurry_area:sakagami-sadaaki:C-6,blurry_area,sakagami-sadaaki,,,C-6,lower half is out of focus
+blurry_area:sakai-kazuo:C-6,blurry_area,sakai-kazuo,,,C-6,lower half is out of focus
+blurry_area:sakio-ken:C-6,blurry_area,sakio-ken,,,C-6,lower half is out of focus
+blurry_area:sakiyama-kitoku:D-5,blurry_area,sakiyama-kitoku,,,D-5,whole section is out of focus
+dates_unclear:sakiyama-kitoku,dates_unclear,sakiyama-kitoku,,,,b. 1819 or 1830?
+dates_unclear:sakiyama-seitoku,dates_unclear,sakiyama-seitoku,,,,1819? or 1830-1914
+blurry_area:sawabe-shigeru:C-6,blurry_area,sawabe-shigeru,,,C-6,lower half is out of focus
+blurry_area:schmidt-stan:C-8A,blurry_area,schmidt-stan,,,C-8A,whole section is out of focus
+blurry_area:shimabuku-eiko:C-12,blurry_area,shimabuku-eiko,,,C-12,whole section is out of focus
+blurry_area:shimabuku-zenji:C-12,blurry_area,shimabuku-zenji,,,C-12,whole section is out of focus
+blurry_area:shimabuku-zenpo:C-12,blurry_area,shimabuku-zenpo,,,C-12,whole section is out of focus
+dates_conflict:shimabukuro-zenryo,dates_conflict,shimabukuro-zenryo,,,,1904-1969 / 1908-1969
+blurry_area:shintani-mitsuhiro:C-6,blurry_area,shintani-mitsuhiro,,,C-6,lower half is out of focus
+dates_conflict:shinzato-jinan,dates_conflict,shinzato-jinan,,,,1901-1945 / 1900-1945
+blurry_area:shirai-hiroshi:C-8A,blurry_area,shirai-hiroshi,,,C-8A,whole section is out of focus
+blurry_area:shoji-hiroshi:C-8A,blurry_area,shoji-hiroshi,,,C-8A,whole section is out of focus
+reading_unclear:sm-ley-art:C-17,reading_unclear,sm-ley-art,,,C-17,"middle of surname hidden by glare, perhaps Smiley"
+blurry_area:sugano-jun:C-8A,blurry_area,sugano-jun,,,C-8A,whole section is out of focus
+blurry_area:sugiura-motokuni:C-8A,blurry_area,sugiura-motokuni,,,C-8A,whole section is out of focus
+blurry_area:sugiyama-shojiro:C-8A,blurry_area,sugiyama-shojiro,,,C-8A,whole section is out of focus
+blurry_area:suzuki-seiko:C-6,blurry_area,suzuki-seiko,,,C-6,lower half is out of focus
+reading_unclear:takae-edward:C-12,reading_unclear,takae-edward,,,C-12,blurred
+blurry_area:takahara:C-6,blurry_area,takahara,,,C-6,lower half is out of focus
+blurry_area:takahashi-saburo:D-4,blurry_area,takahashi-saburo,,,D-4,whole section is out of focus
+dates_unclear:takemura,dates_unclear,takemura,,,,b. about 1830
+reading_unclear:tamei-yoshin:C-12,reading_unclear,tamei-yoshin,,,C-12,blurred
+blurry_area:tamotsu-isamu:C-12,blurry_area,tamotsu-isamu,,,C-12,whole section is out of focus
+blurry_area:tanaka-masahiko:C-8A,blurry_area,tanaka-masahiko,,,C-8A,whole section is out of focus
+blurry_area:tanaka-toji:C-6,blurry_area,tanaka-toji,,,C-6,lower half is out of focus
+reading_unclear:tatsuo-kunio:C-6,reading_unclear,tatsuo-kunio,,,C-6,"blurred, could be Tatsuno"
+dates_unclear:tawada-peichin,dates_unclear,tawada-peichin,,,,1853-1920? / 1853-1920
+dates_unclear:tawada-shinkazu,dates_unclear,tawada-shinkazu,,,,1853-1920?
+blurry_area:tokumine-peichin:C-12,blurry_area,tokumine-peichin,,,C-12,whole section is out of focus
+blurry_area:toma-seiki:C-12,blurry_area,toma-seiki,,,C-12,whole section is out of focus
+blurry_area:tomioka-suehiro:C-6,blurry_area,tomioka-suehiro,,,C-6,lower half is out of focus
+reading_unclear:tomoyori-ryuchiro:C-6,reading_unclear,tomoyori-ryuchiro,,,C-6,"blurred, end of given name unclear"
+blurry_area:tsujikawa-yoshiaki:C-6,blurry_area,tsujikawa-yoshiaki,,,C-6,lower half is out of focus
+blurry_area:tsumura-kei:C-6,blurry_area,tsumura-kei,,,C-6,lower half is out of focus
+reading_unclear:watanabe-shunji:C-12,reading_unclear,watanabe-shunji,,,C-12,blurred
+reading_unclear:wax-james:C-14,reading_unclear,wax-james,,,C-14,"last letter unclear, could be Way"
+reading_unclear:wong-chung:A-1,reading_unclear,wong-chung,,,A-1,"last word faded, perhaps Yao, Yan or Yoh"
+blurry_area:yabu:C-19,blurry_area,yabu,,,C-19,right-hand column is out of focus
+dates_conflict:yagi-meitoku,dates_conflict,yagi-meitoku,,,,1912- / 1910-
+blurry_area:yaguchi-yukata:C-8A,blurry_area,yaguchi-yukata,,,C-8A,whole section is out of focus
+blurry_area:yamaguchi-toru:C-8A,blurry_area,yamaguchi-toru,,,C-8A,whole section is out of focus
+reading_unclear:yamamoto:C-15,reading_unclear,yamamoto,,,C-15,given name completely hidden by glare in every photo
+blurry_area:yamashiro-kenichi:D-3,blurry_area,yamashiro-kenichi,,,D-3,small text is out of focus
+blurry_area:yara-peichin:C-12,blurry_area,yara-peichin,,,C-12,whole section is out of focus
+blurry_area:yoshida-juichi:C-6,blurry_area,yoshida-juichi,,,C-6,lower half is out of focus
+reading_unclear:aha-choko:C-23,reading_unclear,aha-choko,,,C-23,start of surname and part of birth year hidden by glare
+dates_unclear:aha-choko,dates_unclear,aha-choko,,,,1…01-1984
+reading_unclear:neshi-eiko:C-17,reading_unclear,neshi-eiko,,,C-17,"start of surname hidden by glare, perhaps Kaneshi"
+style_unclear:hayashi-ha,style_unclear,,,hayashi-ha,,"the line passes through the Motobu-ha branch, so the direct link is unclear"
+style_unclear:konan-ryu-pangainun-ryu,style_unclear,,,konan-ryu-pangainun-ryu,,partly hidden by glare
+style_unclear:shohei-ryu,style_unclear,,,shohei-ryu,,partly hidden by glare
+section_number_unclear:C-7,section_number_unclear,,,,C-7,the digit is worn off; 7 is the only number missing from the C series
+possible_duplicate:hanashiro:hanashiro-chomo,possible_duplicate,hanashiro,hanashiro-chomo,,,C-19 prints the surname only.
+possible_duplicate:yabu:yabu-kentsu,possible_duplicate,yabu,yabu-kentsu,,,C-19 prints the surname only.
+possible_duplicate:kuniyoshi:kuniyoshi-shinkichi,possible_duplicate,kuniyoshi,kuniyoshi-shinkichi,,,C-19 prints the surname only.
+possible_duplicate:higashionna:higashionna-higaonna-kanryo,possible_duplicate,higashionna,higashionna-higaonna-kanryo,,,C-19 prints the surname only.
+possible_duplicate:ishimine-shinbi:kaneshima-shinbi,possible_duplicate,ishimine-shinbi,kaneshima-shinbi,,,"Same given name, dates, teacher and student, but different surnames."
+possible_duplicate:tawada-peichin:tawada-shinkazu,possible_duplicate,tawada-peichin,tawada-shinkazu,,,Same surname and dates. Peichin is a title.
+possible_duplicate:maeda-peichin:maeda-peichin-gicho,possible_duplicate,maeda-peichin,maeda-peichin-gicho,,,C-12 gives no given name. Both teach Kyan Chotoku.
+possible_duplicate:maeda-peichin:maeda-ginin,possible_duplicate,maeda-peichin,maeda-ginin,,,C-12 gives no given name.
+possible_duplicate:sakiyama-kitoku:sakiyama-seitoku,possible_duplicate,sakiyama-kitoku,sakiyama-seitoku,,,"Similar dates, and both teach Kuniyoshi Shinkichi."
+possible_duplicate:miyagi-takashi:miyagi-takashi-kei,possible_duplicate,miyagi-takashi,miyagi-takashi-kei,,,Both are students of Miyagi Chojun.
+possible_duplicate:yabiku-moden-b-1:yabiku-moden,possible_duplicate,yabiku-moden-b-1,yabiku-moden,,,"Same name, but B-1 prints 1882-1941 and other sections 1878-1945."
+possible_duplicate:shimabuku-taro:shimabukuro-taro,possible_duplicate,shimabuku-taro,shimabukuro-taro,,,The chart uses both surname forms for other people.
+possible_duplicate:inoue-motakatsu:inoue-motokatsu,possible_duplicate,inoue-motakatsu,inoue-motokatsu,,,"One-letter difference, no shared teacher or dates."
+possible_duplicate:inoue-motokotsu:inoue-motokatsu,possible_duplicate,inoue-motokotsu,inoue-motokatsu,,,"One-letter difference, no shared teacher or dates."
+possible_duplicate:oyama-matsutatsu:oyama-masutatsu,possible_duplicate,oyama-matsutatsu,oyama-masutatsu,,,"One-letter difference, no shared teacher or dates."
+possible_duplicate:matayoshi-shimpo:matayoshi-shinpo,possible_duplicate,matayoshi-shimpo,matayoshi-shinpo,,,"One-letter difference, no shared teacher or dates."
+possible_duplicate:nakamoto-masahi:nakamoto-masahiro,possible_duplicate,nakamoto-masahi,nakamoto-masahiro,,,The end of the C-1 name is hidden by glare.
+possible_duplicate:kogushiku-kojo-peichin-matsuhiga:matsu-higa-kojo,possible_duplicate,kogushiku-kojo-peichin-matsuhiga,matsu-higa-kojo,,,"Same dates, and the chart itself puts a question mark on both names."
+possible_duplicate:yun-byong-in:geka-yung,possible_duplicate,yun-byong-in,geka-yung,,,The chart's own footnote in C-10 asks this.
+possible_duplicate:higa-seichin:higa-seichiro,possible_duplicate,higa-seichin,higa-seichiro,,,Both are listed beside Higa Kisuke as students of Chinen Sanda.
+possible_duplicate:izumigawa-kanki:izumigami-kanki,possible_duplicate,izumigawa-kanki,izumigami-kanki,,,Similar surnames in C-18 and D-2.
+dates_inconsistent:oshiro-ogushiku-chojo:toyama-kanken,dates_inconsistent,oshiro-ogushiku-chojo,toyama-kanken,,,"teacher born 1889, student born 1888"
+dates_inconsistent:gokenki:hanashiro-chomo,dates_inconsistent,gokenki,hanashiro-chomo,,,"teacher born 1886, student born 1869"
+dates_inconsistent:yogi-jitsue:yamaguchi-gogen,dates_inconsistent,yogi-jitsue,yamaguchi-gogen,,,"teacher born 1912, student born 1909"
+dates_inconsistent:higa-seko:kamiya-jensei,dates_inconsistent,higa-seko,kamiya-jensei,,,"teacher born 1898, student born 1894"
+dates_inconsistent:tokuyama-seiken:kaneshima-shinsuke,dates_inconsistent,tokuyama-seiken,kaneshima-shinsuke,,,"teacher born 1900, student born 1898"
+dates_inconsistent:higa-seitoku:akamine-seiichi,dates_inconsistent,higa-seitoku,akamine-seiichi,,,"teacher born 1921, student born 1920"
+dates_inconsistent:chinen-shichiyanaka:chinen-sanda-yamani-chinen,dates_inconsistent,chinen-shichiyanaka,chinen-sanda-yamani-chinen,,,"student born 1852, teacher died 1841"

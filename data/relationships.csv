@@ -1,0 +1,876 @@
+teacher,student,kind,sections,needs_review
+wong-chung,chatan-yara,direct,A-1,False
+kusanku,chatan-yara,direct,A-1 | D-1,False
+takahara-peichin,chatan-yara,direct,A-1,False
+kusanku,sakugawa-kanga,direct,A-1 | D-1,False
+takahara-peichin,sakugawa-kanga,direct,A-1,False
+kusanku,kinjo-choken,direct,A-1,False
+takahara-peichin,kinjo-choken,direct,A-1,False
+sakugawa-kanga,sakugawa-kanki,direct,A-1,False
+sakugawa-kanga,makabe-choken,direct,A-1,False
+sakugawa-kanga,matsumura-sokon,direct,A-1,False
+sakugawa-kanga,chinen-yamagushiku,direct,A-1 | D-1,False
+sakugawa-kanga,matsumoto-peichin,direct,A-1,False
+sakugawa-kanga,matsu-higa-kojo,direct,A-1,False
+sakugawa-kanga,ginowan-donchi,direct,A-1 | D-1,False
+sakugawa-kanga,ukuda-peichin,direct,A-1,False
+sakugawa-kanki,matsumura-sokon,uncertain,A-1,True
+makabe-choken,matsumura-sokon,uncertain,A-1,True
+matsumura-sokon,takemura,direct,A-1,False
+matsumura-sokon,ishimine-peichin,direct,A-1 | C-5,False
+matsumura-sokon,tawada-shinkazu,direct,A-1,False
+matsumura-sokon,kanagushiku-sanda-ufuchiku,direct,A-1 | D-4,False
+matsumura-sokon,azato-anko,direct,A-1,False
+matsumura-sokon,kiyuna-peichin,direct,A-1,False
+matsumura-sokon,matsumura-nabe,direct,A-1 | C-2,False
+matsumura-sokon,kyan-chotoku,direct,A-1 | C-12,False
+matsumura-sokon,kyan-chofu,direct,A-1,False
+matsumura-sokon,itosu-anko,direct,A-1,False
+matsumura-sokon,hanashiro-chomo,direct,A-1,False
+matsumura-sokon,yabu-kentsu,direct,A-1,False
+matsumura-sokon,kuwae-ryusei,direct,A-1,False
+matsumura-sokon,motobu-choyu,direct,A-1,False
+matsumura-sokon,itarashiki-cho,direct,A-1,False
+matsumura-sokon,sakihara-peichin,direct,A-1,False
+matsumura-sokon,chibana-chosho,direct,A-1,False
+kiyuna-peichin,soken-hohan,direct,A-1 | C-2,False
+matsumura-nabe,soken-hohan,direct,A-1 | C-2,False
+kyan-chofu,kyan-chotoku,direct,A-1 | C-12,False
+itosu-anko,hanashiro-chomo,direct,A-1 | B-1,False
+itosu-anko,yabu-kentsu,direct,A-1 | B-1,False
+makabe-choken,uku-gigo,uncertain,A-2,True
+uku-gigo,teruya-kise,uncertain,A-2,True
+uku-gigo,yamada-gikei,direct,A-2,False
+teruya-kise,yamada-gikei,direct,A-2,False
+uku-gigo,matsumora-kochiku,direct,A-2,False
+teruya-kise,matsumora-kochiku,direct,A-2,False
+uku-gigo,matsumora-kosaku,direct,A-2,False
+teruya-kise,matsumora-kosaku,direct,A-2,False
+uku-gigo,toguchi-kami,direct,A-2,False
+teruya-kise,toguchi-kami,direct,A-2,False
+uku-gigo,maeda-peichin-gicho,direct,A-2,False
+teruya-kise,maeda-peichin-gicho,direct,A-2,False
+uku-gigo,maeda-ginin,direct,A-2,False
+teruya-kise,maeda-ginin,direct,A-2,False
+uku-gigo,oyadomari-kokan,direct,A-2,False
+teruya-kise,oyadomari-kokan,direct,A-2,False
+anan,yamada-gikei,uncertain,A-2,True
+anan,matsumora-kosaku,uncertain,A-2,True
+anan,oyadomari-kokan,uncertain,A-2,True
+matsumora-kosaku,oshiro-ogushiku-chojo,direct,A-2 | B-12,False
+matsumora-kosaku,matsumora-kousa,direct,A-2,False
+matsumora-kosaku,nakaema-seikichi,direct,A-2,False
+matsumora-kosaku,kaneshiro-kinin,direct,A-2,False
+matsumora-kosaku,sueyoshi-nio,direct,A-2,False
+matsumora-kosaku,kuba-koho,direct,A-2 | B-12,False
+matsumora-kosaku,iha-kodatsu,direct,A-2 | B-12,False
+matsumora-kosaku,yamazato-giki,direct,A-2,False
+matsumora-kosaku,higa-kamado,direct,A-2,False
+matsumora-kosaku,motobu-choki,direct,A-2,False
+matsumora-kosaku,kyan-chotoku,direct,A-2 | C-12,False
+maeda-peichin-gicho,kyan-chotoku,uncertain,A-2,True
+oyadomari-kokan,kyan-chotoku,direct,A-2 | B-13 | C-12,False
+oyadomari-kokan,yamada-gishu,direct,A-2 | B-13,False
+oyadomari-kokan,oyadomari-konin,direct,A-2 | B-13,False
+oyadomari-kokan,oyadomari-kotsu,direct,A-2 | B-13,False
+oyadomari-kokan,oyadomari-eiryo,direct,A-2 | B-13,False
+oyadomari-kokan,henza-ryoji,direct,A-2 | B-13,False
+ason,nakaima-kenri,direct,A-3,False
+ason,sakiyama-seitoku,direct,A-3,False
+nakaima-kenri,nakaima-kenchu,direct,A-3 | C-22 | D-5,False
+sakiyama-seitoku,kuniyoshi-shinkichi,direct,A-3,False
+sakiyama-seitoku,sakiyama-kamarei,direct,A-3,False
+pan-yuba,ryuruko,uncertain,A-3,True
+ryuruko,kanagushiku-machi,direct,A-3,False
+ryuruko,higashionna-higaonna-kanryo,direct,A-3,False
+higashionna-higaonna-kanryo,yoshimura-chogi,direct,A-3,False
+wai-xinxian,higashionna-higaonna-kanryo,direct,A-3,False
+wai-xinxian,arakaki-seisho,direct,A-3,False
+wai-xinxian,senega-gien,direct,A-3,False
+wai-xinxian,kojo-taitai,direct,A-3,False
+arakaki-seisho,higashionna-higaonna-kanryo,direct,A-3 | B-17,False
+kojo-taitai,higashionna-higaonna-kanryo,mutual,A-3,False
+iwah,kojo-ise,direct,A-3,False
+iwah,kojo-kaho,direct,A-3,False
+iwah,maezato-ranho,direct,A-3,False
+kojo-ise,kojo-kaho,direct,A-3 | A-4,False
+kojo-ise,kojo-saikyo,direct,A-3 | A-4 | B-16,False
+kojo-taitai,kojo-saikyo,direct,A-3 | A-4,True
+kojo-kaho,kojo-saikyo,direct,A-3 | A-4 | B-16,True
+kojo-taitai,kojo-shuren,direct,A-3,False
+kojo-kaho,kojo-shuren,direct,A-3 | A-4 | B-16,False
+kojo-taitai,matsuda-tokusaburo,direct,A-3,False
+kojo-kaho,matsuda-tokusaburo,direct,A-3,False
+matsuda-tokusaburo,tongushi-kansaburo,direct,A-3,False
+maezato-ranho,akamine-kaho,direct,A-3,False
+zhou-zhe-he,uechi-kanbum,direct,A-3,False
+kogushiku-kojo-peichin-matsuhiga,kojo-sai-shoei,direct,A-4,False
+kojo-sai-shoei,kojo-ise,direct,A-4,False
+kojo-sai-shoei,kojo-taitai,direct,A-4,False
+kojo-ise,kojo-shuren,direct,A-4,False
+azato-anko,oshiro-ogushiku-chojo,direct,B-1,False
+azato-anko,azato-first-son,direct,B-1,False
+azato-anko,funakoshi-gichin,direct,B-1,False
+azato-first-son,yasuzato-azato-yoriyuki,uncertain,B-1,True
+itosu-anko,funakoshi-gichin,direct,B-1,False
+itosu-anko,gusukuma-shimpan,direct,B-1,False
+itosu-anko,yabiku-moden-b-1,direct,B-1,False
+itosu-anko,nago-chomei,direct,B-1,False
+itosu-anko,tokuda-anbum,direct,B-1,False
+itosu-anko,yamakawa-choran,direct,B-1,False
+itosu-anko,chibana-chosin,direct,B-1 | C-1,False
+itosu-anko,soryoku-chotei,direct,B-1,False
+itosu-anko,kina-shosei,direct,B-1,False
+itosu-anko,mabuni-kenwa,direct,B-1,False
+itosu-anko,oshiro-ogushiku-chojo,direct,B-1,False
+itosu-anko,motobu-choki,direct,B-1,False
+itosu-anko,toyama-kanken,direct,B-1,False
+itosu-anko,kudeken-kenyu,direct,B-1,False
+oshiro-ogushiku-chojo,maeshiro-chotoku,direct,B-1 | B-6 | D-1 | D-2,False
+ishimine-peichin,kaneshima-shinbi,direct,B-2,False
+kaneshima-shinbi,kaneshima-shinei,direct,B-2,False
+motobu-choyu,uehara-seikichi,direct,B-3 | C-11,False
+motobu-choyu,motobu-chomo,direct,B-3,False
+yabu-kentsu,miyazato-eiko,direct,B-4,False
+yabu-kentsu,taira-shinken,direct,B-4,False
+yabu-kentsu,gima-shinken,direct,B-4,False
+yabu-kentsu,shimabukuro-zenryo,direct,B-4,False
+yabu-kentsu,toyama-kanken,direct,B-4,False
+yabu-kentsu,kina-shosei,direct,B-4,False
+toyama-kanken,nakasone-genwa,direct,B-4,False
+kyan-chotoku,hisataka-kori,direct,B-5 | C-12,False
+kyan-chotoku,nakazato-joen,direct,B-5 | C-12,False
+kyan-chotoku,shimabukuro-zenryo,direct,B-5 | C-12,False
+kyan-chotoku,shimabukuro-taro,direct,B-5,False
+kyan-chotoku,shimabukuro-tatsuo,direct,B-5 | C-17,False
+kyan-chotoku,shimabukuro-eizo,direct,B-5 | C-12,False
+kyan-chotoku,chitose-tsuyoshi,direct,B-5 | C-15,False
+kyan-chotoku,arakaki-ankichi,direct,B-5,False
+kyan-chotoku,nagamine-shoshin,direct,B-5 | B-12 | C-14,False
+kyan-chotoku,buni-okihara,direct,B-5 | C-12,False
+oshiro-ogushiku-chojo,tokuyama-seiken,direct,B-6 | D-1,False
+oshiro-ogushiku-chojo,toyama-kanken,direct,B-6,True
+oshiro-ogushiku-chojo,goya-eishin,direct,B-6,False
+oshiro-ogushiku-chojo,kinjo-hiroshi,direct,B-6 | D-1,False
+oshiro-ogushiku-chojo,funakoshi-gigo,direct,B-6,False
+funakoshi-gichin,funakoshi-gigo,direct,B-6,False
+funakoshi-gichin,shimoda-takeshi,direct,B-6,False
+funakoshi-gichin,ohtsuka-hironori,direct,B-6 | C-9,False
+funakoshi-gichin,tanaka-hiroku,direct,B-6 | C-8B,False
+funakoshi-gichin,obata-isao,direct,B-6 | C-8B,False
+funakoshi-gichin,konishi-yasuhiro,direct,B-6 | C-7,False
+funakoshi-gichin,egami-shigeru,direct,B-6 | C-8B,False
+funakoshi-gichin,takagi-fusajiro,direct,B-6 | C-8B,False
+funakoshi-gichin,takagi-masatomo,direct,B-6 | C-8A,False
+funakoshi-gichin,noguchi-hiroshi,direct,B-6 | C-8B,False
+funakoshi-gichin,ito-kimio,direct,B-6 | C-8A,False
+funakoshi-gichin,nakayama-masatoshi,direct,B-6 | C-8A,False
+funakoshi-gichin,hironishi-genshin,direct,B-6 | C-8B,False
+funakoshi-gichin,okano-tomasaburo,direct,B-6 | C-8B,False
+funakoshi-gichin,oyama-matsutatsu,direct,B-6,False
+funakoshi-gichin,gima-shinken,direct,B-6 | C-8B,False
+funakoshi-gichin,taira-shinken,direct,B-6,False
+funakoshi-gichin,nishiyama-hidetaka,direct,B-6 | C-8A,False
+funakoshi-gichin,kase-taiji,direct,B-6 | C-8A,False
+funakoshi-gichin,yamada-tatsuo,direct,B-6,False
+funakoshi-gichin,ozawa-osamu,direct,B-6 | C-8A,False
+funakoshi-gichin,sasaki-takashi,direct,B-6 | C-8B,False
+funakoshi-gichin,miyata-minoru,direct,B-6 | C-8A,False
+obata-isao,tanaka-hiroku,direct,B-6 | C-8B,False
+mabuni-kenwa,watanabe-katsu,direct,B-7 | C-6,False
+mabuni-kenwa,mabuni-kanei,direct,B-7 | C-6,False
+mabuni-kenwa,iwata-manzo,direct,B-7 | C-6,False
+mabuni-kenwa,kuniba-kokuba-kosei,direct,B-7 | C-6,True
+mabuni-kenwa,sakagami-ryusho,direct,B-7 | C-6,False
+mabuni-kenwa,tani-chojiro,direct,B-7 | C-6,False
+mabuni-kenwa,mabuni-kenzo,direct,B-7 | C-6,False
+mabuni-kenwa,uechi-kanei-mabuni-student,direct,B-7 | C-6,False
+mabuni-kenwa,shiraishi-tsunetaka,direct,B-7 | C-6,False
+mabuni-kenwa,konishi-yasuhiro,direct,B-7 | C-7,False
+mabuni-kenwa,inoue-motokatsu,direct,B-7,False
+mabuni-kenwa,tomoyori-ryusei,direct,B-7 | C-6,False
+mabuni-kenwa,sawayama-masaru,direct,B-7,False
+motobu-choki,motobu-chomei,direct,B-8 | C-11,False
+motobu-choki,motobu-chosei,direct,B-8 | C-11,False
+motobu-choki,nakama-chozo,direct,B-8,False
+motobu-choki,shimabukuro-tatsuo,direct,B-8 | C-17,False
+motobu-choki,shimabukuro-eizo,direct,B-8,False
+motobu-choki,kaneshima-shinsuke,direct,B-8 | C-4,False
+motobu-choki,nagamine-shoshin,direct,B-8 | B-12 | C-14,False
+motobu-choki,miyahira-katsuya,direct,B-8,False
+motobu-choki,nakamura-shigeru,direct,B-8,False
+motobu-choki,konishi-yasuhiro,direct,B-8 | C-7,False
+motobu-choki,ohtsuka-hironori,direct,B-8 | C-9,False
+motobu-choki,inoue-motakatsu,direct,B-8,False
+motobu-choki,yamada-tatsuo,direct,B-8,False
+motobu-choki,kuniba-kokuba-kosei,direct,B-8 | C-11,False
+chibana-chosin,miyahira-katsuya,direct,B-9 | C-1,False
+chibana-chosin,kinjo-kensei-kaneshiro-kanemori,direct,B-9 | C-1 | C-3,False
+chibana-chosin,ishikawa-seitoku,direct,B-9,False
+chibana-chosin,arakaki-ankichi,direct,B-9,False
+chibana-chosin,nakama-chozo,direct,B-9 | C-1,False
+gusukuma-shimpan,ogasawara-jiro,direct,B-10,False
+gusukuma-shimpan,iha-seikichi,direct,B-10,False
+gusukuma-shimpan,kaneshima-shinsuke,direct,B-10 | C-4,False
+gusukuma-shimpan,tamae-hiroyasu,direct,B-10,False
+gusukuma-shimpan,ichikawa-horoku,direct,B-10,False
+gusukuma-shimpan,gusukuma-koshin,direct,B-10,False
+gusukuma-shimpan,kimura-kozan,direct,B-10,False
+gusukuma-shimpan,kiyuna-chosei,direct,B-10,False
+gusukuma-shimpan,ameku-jinsuke,direct,B-10,False
+gusukuma-shimpan,tokuyama-seiken,direct,B-10,False
+hanashiro-chomo,tokuyama-seiken,direct,B-11,False
+hanashiro-chomo,nakama-chozo,direct,B-11,False
+hanashiro-chomo,shimabukuro-zenryo,direct,B-11,False
+hanashiro-chomo,kinjo-hiroshi,direct,B-11,False
+hanashiro-chomo,nakamura-shigeru,direct,B-11,False
+kuniyoshi-shinkichi,nakamura-shigeru,direct,B-11,False
+kuniyoshi-shinkichi,kuniyoshi-kamarei,direct,B-11,False
+kuniyoshi-shinkichi,nakamura-heisaburo,direct,B-11 | D-5,False
+kuba-koho,nakamoto-kosei,direct,B-12,False
+iha-kodatsu,kuba-chojin,direct,B-12 | C-13 | C-14,False
+iha-kodatsu,iha-kosei,direct,B-12,False
+iha-kodatsu,nakasone-seiyu,direct,B-12 | C-13,False
+iha-kodatsu,maeda-gisei,direct,B-12,False
+iha-kodatsu,nagamine-shoshin,unclear,B-12,True
+iha-kodatsu,toguchi-seijin,unclear,B-12,True
+iha-kodatsu,oyadomari-koko,unclear,B-12,True
+kuba-chojin,yara-choi,direct,B-12 | C-13,False
+oyadomari-kotsu,hokama-seijun,direct,B-13,False
+oyadomari-kotsu,hokama-seikichi,direct,B-13,False
+oyadomari-kotsu,henza-ryosho,direct,B-13,False
+oyadomari-eiryo,henza-ryosho,direct,B-13,False
+gokenki,hanashiro-chomo,direct,B-14,True
+gokenki,sagara,direct,B-14,False
+gokenki,andaya-andaniya-seisho,direct,B-14,False
+gokenki,yabe,direct,B-14,False
+gokenki,medorima,direct,B-14,False
+gokenki,matayoshi-shimpo,direct,B-14,False
+gokenki,mabuni-kenwa,direct,B-14,False
+gokenki,kyoda-juhatsu,direct,B-14,False
+gokenki,soken-hohan,direct,B-14 | C-2,False
+gokenki,kinjo-kana,direct,B-14,False
+gokenki,nakaima-kenko,direct,B-14,False
+uechi-kanbum,tomoyose-ryuyu,direct,B-15 | C-21,False
+uechi-kanbum,uehara-saburo,direct,B-15,False
+uechi-kanbum,akamine-kaei,direct,B-15 | C-21,False
+uechi-kanbum,tamamura-susumu,direct,B-15,False
+uechi-kanbum,uechi-kanei,direct,B-15 | C-21,False
+uechi-kanbum,kishimoto-kazuo,direct,B-15,False
+uechi-kanbum,yamashiro-kata,direct,B-15,False
+uechi-kanbum,sakiyama-kazuo,direct,B-15,False
+uechi-kanbum,shimabuku-natsukichi,direct,B-15,False
+uechi-kanbum,atsugi-kazuo,direct,B-15,False
+uechi-kanbum,toyama-seiko,direct,B-15 | C-21,False
+kojo-shuren,kojo-kafu,direct,B-16 | C-20,False
+kojo-saikyo,kojo-kafu,direct,B-16 | C-20,False
+arakaki-seisho,toyama-kanken,direct,B-17,False
+arakaki-seisho,chitose-tsuyoshi,direct,B-17 | C-15,False
+arakaki-seisho,mabuni-kenwa,direct,B-17,False
+arakaki-seisho,funakoshi-gichin,direct,B-17,False
+higashionna-higaonna-kanryo,nakamoto-seibun,direct,B-17,False
+higashionna-higaonna-kanryo,gushimiyagushiku-hohitsu,direct,B-17,False
+higashionna-higaonna-kanryo,miyagi-chojun,direct,B-17 | B-18,False
+higashionna-higaonna-kanryo,mabuni-kenwa,direct,B-17,False
+higashionna-higaonna-kanryo,gusukuma-koki,direct,B-17,False
+higashionna-higaonna-kanryo,kyoda-juhatsu,direct,B-17,False
+higashionna-higaonna-kanryo,toyama-kanken,direct,B-17,False
+higashionna-higaonna-kanryo,higa-seko,direct,B-17 | B-18,False
+higashionna-higaonna-kanryo,ura-soki,direct,B-17,False
+arakaki-ryuko,miyagi-chojun,uncertain,B-18,True
+miyagi-chojun,higa-seko,direct,B-18 | C-18,False
+miyagi-chojun,miyazato-eiko,direct,B-18 | C-18,False
+miyagi-chojun,madambashi-keiyo,direct,B-18 | C-18,False
+miyagi-chojun,yagi-meitoku,direct,B-18 | C-18,False
+miyagi-chojun,kinjo-kame,direct,B-18 | C-18,False
+miyagi-chojun,miyagi-takashi,direct,B-18,False
+miyagi-chojun,miyazato-eiichi,direct,B-18 | C-18,False
+miyagi-chojun,iha-koshin,direct,B-18 | C-18,False
+miyagi-chojun,kina-seiko,direct,B-18 | C-18,False
+miyagi-chojun,tomoyori-ryusei,direct,B-18,False
+miyagi-chojun,itokasu-yoshie,direct,B-18,False
+miyagi-chojun,shinzato-jinan,direct,B-18 | C-18,False
+miyagi-chojun,yogi-jitsue,direct,B-18 | C-18,False
+miyagi-chojun,yamaguchi-gogen,direct,B-18 | C-18,False
+miyagi-chojun,sakiyama-tatsunori,direct,B-18,False
+miyagi-chojun,arakaki-shuichi,direct,B-18,False
+miyagi-chojun,shimabukuro-tatsuo,direct,B-18 | C-17,False
+miyagi-chojun,shimabukuro-eizo,direct,B-18,False
+miyagi-chojun,nakaima-genkai,direct,B-18,False
+miyagi-chojun,toguchi-seikichi,direct,B-18 | C-18,False
+miyagi-chojun,fukuchi-seiko,direct,B-18 | C-18,False
+miyagi-chojun,kamiya-jensei,direct,B-18,False
+shinzato-jinan,higa-yuchoku,direct,B-18,False
+yogi-jitsue,yamaguchi-gogen,direct,B-18 | C-18,True
+higa-seko,toguchi-seikichi,direct,B-18 | C-18,False
+higa-seko,fukuchi-seiko,direct,B-18 | C-18,False
+higa-seko,kamiya-jensei,direct,B-18,True
+tawada-peichin,chibana-chosin,direct,C-1,False
+chibana-chosin,nakamoto-masahi,direct,C-1,False
+chibana-chosin,yamashita-tadashi,direct,C-1,False
+chibana-chosin,nakazato-shugoro,direct,C-1,False
+chibana-chosin,nakazato-akira,direct,C-1,False
+chibana-chosin,higa-yuchoku,direct,C-1,False
+chibana-chosin,iha-kotaro,direct,C-1,False
+chibana-chosin,nakamura-ankichi,direct,C-1,False
+chibana-chosin,shinzato-yoshihide,direct,C-1,False
+nakazato-shugoro,yamashita-tadashi,direct,C-1,False
+nakazato-shugoro,nakazato-minoru,direct,C-1,False
+miyahira-katsuya,iha-seikichi,direct,C-1,False
+higa-yuchoku,onaga-yoshimitsu,direct,C-1,False
+higa-yuchoku,iha-kotaro,direct,C-1,False
+nakama-chozo,nakamura-ankichi,direct,C-1,False
+chikin-kraka,komesu-ushi,direct,C-2,False
+komesu-ushi,soken-hohan,direct,C-2,False
+soken-hohan,akamine-seiyu,direct,C-2,False
+soken-hohan,nishihira-kosei,direct,C-2,False
+soken-hohan,teruya-isamu,direct,C-2,False
+soken-hohan,yabiku-takaya,direct,C-2,False
+soken-hohan,kohama-jushin,direct,C-2,False
+soken-hohan,arakaki-seiki,direct,C-2,False
+soken-hohan,kuda-yuichi,direct,C-2,False
+soken-hohan,kise-fuse,direct,C-2,False
+soken-hohan,inoue-mitsuo,direct,C-2,False
+soken-hohan,nakazato-hideo,direct,C-2,False
+soken-hohan,nishime-jinjiro,direct,C-2,False
+soken-hohan,kikumura-hiroshi,direct,C-2,False
+soken-hohan,miyahira-takeshi,direct,C-2,False
+soken-hohan,osborne-roy,direct,C-2,False
+soken-hohan,aguilar-vincente-cruz,direct,C-2,False
+soken-hohan,hunnicutt-tom,direct,C-2,False
+soken-hohan,shelton-david,direct,C-2,False
+soken-hohan,mauck-david,direct,C-2,False
+kise-fuse,osborne-roy,uncertain,C-2,True
+kise-fuse,aguilar-vincente-cruz,uncertain,C-2,True
+kise-fuse,hunnicutt-tom,uncertain,C-2,True
+kise-fuse,shelton-david,uncertain,C-2,True
+kise-fuse,mauck-david,uncertain,C-2,True
+kinjo-kensei-kaneshiro-kanemori,shintaro-yoshizato,direct,C-3,False
+kaneshima-sannosuke,shintaro-yoshizato,direct,C-3,False
+kyan-chotoku,kaneshima-shinsuke,direct,C-4,False
+tokuyama-seiken,kaneshima-shinsuke,direct,C-4,True
+kaneshima-shinsuke,kinjo-kyuyu,direct,C-4,False
+ishimine-peichin,ishimine-shinbi,direct,C-5,False
+ishimine-shinbi,kaneshima-shinei,direct,C-5,False
+mabuni-kenwa,abe-hachiro,direct,C-6,False
+mabuni-kenwa,tsujikawa-yoshiaki,direct,C-6,False
+sakagami-ryusho,tsumura-kei,direct,C-6,False
+sakagami-ryusho,sawabe-shigeru,direct,C-6,False
+sakagami-ryusho,suzuki-seiko,direct,C-6,False
+sakagami-ryusho,sakagami-sadaaki,direct,C-6,False
+sakagami-ryusho,demura-fumio,direct,C-6 | D-2,False
+mabuni-kenzo,shintani-mitsuhiro,direct,C-6,False
+mabuni-kenzo,tanaka-toji,direct,C-6,False
+mabuni-kenzo,tomioka-suehiro,direct,C-6,False
+mabuni-kenzo,sakai-kazuo,direct,C-6,False
+mabuni-kenzo,kitano-nobuyasu,direct,C-6,False
+mabuni-kenzo,yoshida-juichi,direct,C-6,False
+tani-chojiro,kusano-kenji,direct,C-6,False
+tani-chojiro,kimura-shigeru,direct,C-6,False
+tani-chojiro,fujiwara-katsumi,direct,C-6,False
+tani-chojiro,nambu-yoshinao,direct,C-6,False
+tani-chojiro,kawata,direct,C-6,False
+tani-chojiro,takahara,direct,C-6,False
+iwata-manzo,murayama-kunio,direct,C-6,False
+iwata-manzo,iwata-genzo,direct,C-6,False
+iwata-manzo,nigishi-yuichi,direct,C-6,False
+mabuni-kanei,nigishi-yuichi,direct,C-6,False
+iwata-manzo,sakio-ken,direct,C-6,False
+mabuni-kanei,sakio-ken,direct,C-6,False
+kuniba-kokuba-kosei,kuniba-shogo,direct,C-6,False
+kuniba-kokuba-kosei,hayashi-teruo,direct,C-6,False
+kuniba-shogo,kuniba-kotsuke,direct,C-6,False
+kuniba-shogo,kuniba-kozo,direct,C-6,False
+kuniba-shogo,tatsuo-kunio,direct,C-6,False
+kuniba-shogo,masuaki-minamide,direct,C-6,False
+kuniba-shogo,kotaka-chuzo,direct,C-6,False
+hayashi-teruo,kotaka-chuzo,direct,C-6,False
+tomoyori-ryusei,tomoyori-ryuchiro,direct,C-6,False
+konishi-yasuhiro,inoue-motokatsu,direct,C-7,False
+konishi-yasuhiro,konishi-takehiro,direct,C-7,False
+konishi-yasuhiro,yamazaki-kiyoshi,direct,C-7,False
+funakoshi-gichin,okazaki-teruyuki,direct,C-8A,False
+takagi-masatomo,shoji-hiroshi,group,C-8A,False
+nakayama-masatoshi,shoji-hiroshi,group,C-8A,False
+ito-kimio,shoji-hiroshi,group,C-8A,False
+miyata-minoru,shoji-hiroshi,group,C-8A,False
+kase-taiji,shoji-hiroshi,group,C-8A,False
+nishiyama-hidetaka,shoji-hiroshi,group,C-8A,False
+okazaki-teruyuki,shoji-hiroshi,group,C-8A,False
+ozawa-osamu,shoji-hiroshi,group,C-8A,False
+takagi-masatomo,yamaguchi-toru,group,C-8A,False
+nakayama-masatoshi,yamaguchi-toru,group,C-8A,False
+ito-kimio,yamaguchi-toru,group,C-8A,False
+miyata-minoru,yamaguchi-toru,group,C-8A,False
+kase-taiji,yamaguchi-toru,group,C-8A,False
+nishiyama-hidetaka,yamaguchi-toru,group,C-8A,False
+okazaki-teruyuki,yamaguchi-toru,group,C-8A,False
+ozawa-osamu,yamaguchi-toru,group,C-8A,False
+takagi-masatomo,asai-tetsukiko,group,C-8A,False
+nakayama-masatoshi,asai-tetsukiko,group,C-8A,False
+ito-kimio,asai-tetsukiko,group,C-8A,False
+miyata-minoru,asai-tetsukiko,group,C-8A,False
+kase-taiji,asai-tetsukiko,group,C-8A,False
+nishiyama-hidetaka,asai-tetsukiko,group,C-8A,False
+okazaki-teruyuki,asai-tetsukiko,group,C-8A,False
+ozawa-osamu,asai-tetsukiko,group,C-8A,False
+takagi-masatomo,mikami-takuyuki,group,C-8A,False
+nakayama-masatoshi,mikami-takuyuki,group,C-8A,False
+ito-kimio,mikami-takuyuki,group,C-8A,False
+miyata-minoru,mikami-takuyuki,group,C-8A,False
+kase-taiji,mikami-takuyuki,group,C-8A,False
+nishiyama-hidetaka,mikami-takuyuki,group,C-8A,False
+okazaki-teruyuki,mikami-takuyuki,group,C-8A,False
+ozawa-osamu,mikami-takuyuki,group,C-8A,False
+takagi-masatomo,kanazawa-hirokazu,group,C-8A,False
+nakayama-masatoshi,kanazawa-hirokazu,group,C-8A,False
+ito-kimio,kanazawa-hirokazu,group,C-8A,False
+miyata-minoru,kanazawa-hirokazu,group,C-8A,False
+kase-taiji,kanazawa-hirokazu,group,C-8A,False
+nishiyama-hidetaka,kanazawa-hirokazu,group,C-8A,False
+okazaki-teruyuki,kanazawa-hirokazu,group,C-8A,False
+ozawa-osamu,kanazawa-hirokazu,group,C-8A,False
+takagi-masatomo,sugiura-motokuni,group,C-8A,False
+nakayama-masatoshi,sugiura-motokuni,group,C-8A,False
+ito-kimio,sugiura-motokuni,group,C-8A,False
+miyata-minoru,sugiura-motokuni,group,C-8A,False
+kase-taiji,sugiura-motokuni,group,C-8A,False
+nishiyama-hidetaka,sugiura-motokuni,group,C-8A,False
+okazaki-teruyuki,sugiura-motokuni,group,C-8A,False
+ozawa-osamu,sugiura-motokuni,group,C-8A,False
+takagi-masatomo,sugano-jun,group,C-8A,False
+nakayama-masatoshi,sugano-jun,group,C-8A,False
+ito-kimio,sugano-jun,group,C-8A,False
+miyata-minoru,sugano-jun,group,C-8A,False
+kase-taiji,sugano-jun,group,C-8A,False
+nishiyama-hidetaka,sugano-jun,group,C-8A,False
+okazaki-teruyuki,sugano-jun,group,C-8A,False
+ozawa-osamu,sugano-jun,group,C-8A,False
+takagi-masatomo,enoeda-keinosuke,group,C-8A,False
+nakayama-masatoshi,enoeda-keinosuke,group,C-8A,False
+ito-kimio,enoeda-keinosuke,group,C-8A,False
+miyata-minoru,enoeda-keinosuke,group,C-8A,False
+kase-taiji,enoeda-keinosuke,group,C-8A,False
+nishiyama-hidetaka,enoeda-keinosuke,group,C-8A,False
+okazaki-teruyuki,enoeda-keinosuke,group,C-8A,False
+ozawa-osamu,enoeda-keinosuke,group,C-8A,False
+takagi-masatomo,shirai-hiroshi,group,C-8A,False
+nakayama-masatoshi,shirai-hiroshi,group,C-8A,False
+ito-kimio,shirai-hiroshi,group,C-8A,False
+miyata-minoru,shirai-hiroshi,group,C-8A,False
+kase-taiji,shirai-hiroshi,group,C-8A,False
+nishiyama-hidetaka,shirai-hiroshi,group,C-8A,False
+okazaki-teruyuki,shirai-hiroshi,group,C-8A,False
+ozawa-osamu,shirai-hiroshi,group,C-8A,False
+takagi-masatomo,yaguchi-yukata,group,C-8A,False
+nakayama-masatoshi,yaguchi-yukata,group,C-8A,False
+ito-kimio,yaguchi-yukata,group,C-8A,False
+miyata-minoru,yaguchi-yukata,group,C-8A,False
+kase-taiji,yaguchi-yukata,group,C-8A,False
+nishiyama-hidetaka,yaguchi-yukata,group,C-8A,False
+okazaki-teruyuki,yaguchi-yukata,group,C-8A,False
+ozawa-osamu,yaguchi-yukata,group,C-8A,False
+takagi-masatomo,oishi-takeshi,group,C-8A,False
+nakayama-masatoshi,oishi-takeshi,group,C-8A,False
+ito-kimio,oishi-takeshi,group,C-8A,False
+miyata-minoru,oishi-takeshi,group,C-8A,False
+kase-taiji,oishi-takeshi,group,C-8A,False
+nishiyama-hidetaka,oishi-takeshi,group,C-8A,False
+okazaki-teruyuki,oishi-takeshi,group,C-8A,False
+ozawa-osamu,oishi-takeshi,group,C-8A,False
+takagi-masatomo,tanaka-masahiko,group,C-8A,False
+nakayama-masatoshi,tanaka-masahiko,group,C-8A,False
+ito-kimio,tanaka-masahiko,group,C-8A,False
+miyata-minoru,tanaka-masahiko,group,C-8A,False
+kase-taiji,tanaka-masahiko,group,C-8A,False
+nishiyama-hidetaka,tanaka-masahiko,group,C-8A,False
+okazaki-teruyuki,tanaka-masahiko,group,C-8A,False
+ozawa-osamu,tanaka-masahiko,group,C-8A,False
+takagi-masatomo,mori-masataka,group,C-8A,False
+nakayama-masatoshi,mori-masataka,group,C-8A,False
+ito-kimio,mori-masataka,group,C-8A,False
+miyata-minoru,mori-masataka,group,C-8A,False
+kase-taiji,mori-masataka,group,C-8A,False
+nishiyama-hidetaka,mori-masataka,group,C-8A,False
+okazaki-teruyuki,mori-masataka,group,C-8A,False
+ozawa-osamu,mori-masataka,group,C-8A,False
+takagi-masatomo,kisaka-katsuya,group,C-8A,False
+nakayama-masatoshi,kisaka-katsuya,group,C-8A,False
+ito-kimio,kisaka-katsuya,group,C-8A,False
+miyata-minoru,kisaka-katsuya,group,C-8A,False
+kase-taiji,kisaka-katsuya,group,C-8A,False
+nishiyama-hidetaka,kisaka-katsuya,group,C-8A,False
+okazaki-teruyuki,kisaka-katsuya,group,C-8A,False
+ozawa-osamu,kisaka-katsuya,group,C-8A,False
+takagi-masatomo,ochi-hideki,group,C-8A,False
+nakayama-masatoshi,ochi-hideki,group,C-8A,False
+ito-kimio,ochi-hideki,group,C-8A,False
+miyata-minoru,ochi-hideki,group,C-8A,False
+kase-taiji,ochi-hideki,group,C-8A,False
+nishiyama-hidetaka,ochi-hideki,group,C-8A,False
+okazaki-teruyuki,ochi-hideki,group,C-8A,False
+ozawa-osamu,ochi-hideki,group,C-8A,False
+takagi-masatomo,ivan-daniel,group,C-8A,False
+nakayama-masatoshi,ivan-daniel,group,C-8A,False
+ito-kimio,ivan-daniel,group,C-8A,False
+miyata-minoru,ivan-daniel,group,C-8A,False
+kase-taiji,ivan-daniel,group,C-8A,False
+nishiyama-hidetaka,ivan-daniel,group,C-8A,False
+okazaki-teruyuki,ivan-daniel,group,C-8A,False
+ozawa-osamu,ivan-daniel,group,C-8A,False
+takagi-masatomo,fusaro-robert,group,C-8A,False
+nakayama-masatoshi,fusaro-robert,group,C-8A,False
+ito-kimio,fusaro-robert,group,C-8A,False
+miyata-minoru,fusaro-robert,group,C-8A,False
+kase-taiji,fusaro-robert,group,C-8A,False
+nishiyama-hidetaka,fusaro-robert,group,C-8A,False
+okazaki-teruyuki,fusaro-robert,group,C-8A,False
+ozawa-osamu,fusaro-robert,group,C-8A,False
+takagi-masatomo,koyama-shojiro,group,C-8A,False
+nakayama-masatoshi,koyama-shojiro,group,C-8A,False
+ito-kimio,koyama-shojiro,group,C-8A,False
+miyata-minoru,koyama-shojiro,group,C-8A,False
+kase-taiji,koyama-shojiro,group,C-8A,False
+nishiyama-hidetaka,koyama-shojiro,group,C-8A,False
+okazaki-teruyuki,koyama-shojiro,group,C-8A,False
+ozawa-osamu,koyama-shojiro,group,C-8A,False
+takagi-masatomo,sugiyama-shojiro,group,C-8A,False
+nakayama-masatoshi,sugiyama-shojiro,group,C-8A,False
+ito-kimio,sugiyama-shojiro,group,C-8A,False
+miyata-minoru,sugiyama-shojiro,group,C-8A,False
+kase-taiji,sugiyama-shojiro,group,C-8A,False
+nishiyama-hidetaka,sugiyama-shojiro,group,C-8A,False
+okazaki-teruyuki,sugiyama-shojiro,group,C-8A,False
+ozawa-osamu,sugiyama-shojiro,group,C-8A,False
+takagi-masatomo,schmidt-stan,group,C-8A,False
+nakayama-masatoshi,schmidt-stan,group,C-8A,False
+ito-kimio,schmidt-stan,group,C-8A,False
+miyata-minoru,schmidt-stan,group,C-8A,False
+kase-taiji,schmidt-stan,group,C-8A,False
+nishiyama-hidetaka,schmidt-stan,group,C-8A,False
+okazaki-teruyuki,schmidt-stan,group,C-8A,False
+ozawa-osamu,schmidt-stan,group,C-8A,False
+funakoshi-gichin,higuchi-kunio,direct,C-8B,False
+funakoshi-gichin,ohshima-tsutomu,direct,C-8B,False
+funakoshi-gichin,tamio-takemori,direct,C-8B,False
+egami-shigeru,miyamoto-tomoji,direct,C-8B,False
+egami-shigeru,aoki-hiroyuku,direct,C-8B,False
+egami-shigeru,harada-mitsusuke,direct,C-8B,False
+egami-shigeru,ihara-kiyoshi,direct,C-8B,False
+noguchi-hiroshi,ohshima-tsutomu,direct,C-8B,False
+obata-isao,ivan-daniel,direct,C-8B,False
+obata-isao,tabata-kazumi,direct,C-8B,False
+gima-shinken,higuchi-ikuo,direct,C-8B,False
+sasaki-takashi,miwa-mamoru,direct,C-8B,False
+ohtsuka-hironori,shintani-masaru,direct,C-9,False
+ohtsuka-hironori,arakawa-toru,direct,C-9,False
+ohtsuka-hironori,ohtsuka-hironori-ii-jiro,direct,C-9,False
+ohtsuka-hironori,bo-hideo,direct,C-9,False
+ohtsuka-hironori,suzuki-tatsuo,direct,C-9,False
+ohtsuka-hironori,ajari-yoshiaki,direct,C-9,False
+ohtsuka-hironori,eriguchi-eiichi,direct,C-9,False
+ohtsuka-hironori,abe-hidetaka,direct,C-9,False
+ohtsuka-hironori,horiguchi-kenichi,direct,C-9,False
+ohtsuka-hironori,patterson-cecil,direct,C-9,False
+ohtsuka-hironori,todd-walter,direct,C-9,False
+toyama-kanken,hatoyama-hiroshi,direct,C-10,False
+toyama-kanken,hanaue-toshio,direct,C-10,False
+toyama-kanken,koyasu-michio,direct,C-10,False
+toyama-kanken,yun-byong-in,direct,C-10,False
+toyama-kanken,ichikawa-isao,direct,C-10,False
+toyama-kanken,watanabe-kenichi,direct,C-10,False
+toyama-kanken,onishi-eizo,direct,C-10,False
+toyama-kanken,takahashi-yoko,direct,C-10,False
+toyama-kanken,ito-mikihiro,direct,C-10,False
+toyama-kanken,ichiro-korishima,direct,C-10,False
+toyama-kanken,taruzaki-takeo,direct,C-10,False
+toyama-kanken,yoshikawa-hideo,direct,C-10,False
+yun-byong-in,lee-nam-suk,direct,C-10,False
+yun-byong-in,park-chull-he,direct,C-10,False
+onishi-eizo,kaloudis-edward,direct,C-10,False
+onishi-eizo,frost-brian,direct,C-10,False
+takahashi-yoko,todd-walter,direct,C-10,False
+uehara-seikichi,motobu-chomei,direct,C-11,False
+uehara-seikichi,uehara-yoshio,direct,C-11,False
+uehara-seikichi,sakaguchi-kyofu,direct,C-11,False
+uehara-seikichi,kaneshiro-kentoku,direct,C-11,False
+uehara-seikichi,toma-shian,direct,C-11,False
+uehara-seikichi,chibana-ryoko,direct,C-11,False
+uehara-seikichi,higa-seitoku,direct,C-11,False
+toyama-kanken,higa-seitoku,direct,C-11,False
+kishimoto-soko,higa-seitoku,direct,C-11,False
+nakama-chozo,higa-seitoku,unclear,C-11,True
+takemura,kishimoto-soko,direct,C-11,False
+kishimoto-soko,shukumine-seiken,direct,C-11,False
+higa-seitoku,araki-shingo,direct,C-11,False
+higa-seitoku,higa-kiyohiko,direct,C-11,False
+higa-seitoku,akamine-seiichi,direct,C-11,True
+shukumine-seiken,akamine-seiichi,direct,C-11,False
+shukumine-seiken,tosa-kunehiko,direct,C-11,False
+shukumine-seiken,takahashi-yoichi,direct,C-11,False
+shukumine-seiken,kayama-norio,direct,C-11,False
+tokumine-peichin,kyan-chotoku,direct,C-12,False
+maeda-peichin,kyan-chotoku,direct,C-12,False
+yara-peichin,kyan-chotoku,direct,C-12,False
+shimabukuro-eizo,shimabuku-eiko,direct,C-12,False
+shimabukuro-eizo,inamine-seijin,direct,C-12,False
+shimabukuro-eizo,matsuni,direct,C-12,False
+shimabukuro-eizo,pearson-sam,direct,C-12,False
+shimabukuro-eizo,gneck-anthony,direct,C-12,False
+hisataka-kori,hisataka-kukan,direct,C-12,False
+hisataka-kori,watanabe-shunji,direct,C-12,False
+shimabukuro-zenryo,shimabuku-zenpo,direct,C-12,False
+shimabukuro-zenryo,maeshiro-shuzen,direct,C-12,False
+shimabukuro-zenryo,shimabuku-zenji,direct,C-12,False
+shimabukuro-zenryo,tamotsu-isamu,direct,C-12,False
+shimabukuro-zenryo,toma-seiki,direct,C-12,False
+shimabukuro-zenryo,dailey-walter,direct,C-12,False
+shimabukuro-zenryo,tamei-yoshin,direct,C-12,False
+shimabukuro-zenryo,takae-edward,direct,C-12,False
+maeshiro-shuzen,kochi-katsuaki,direct,C-12,False
+maeshiro-shuzen,kise-fuse,direct,C-12,False
+toma-seiki,toma-shian,direct,C-12,False
+buni-okihara,nakama-haruku,direct,C-12,False
+nakama-haruku,mukai-masahiro,direct,C-12,False
+nakasone-seiyu,tokashiki-iken,direct,C-13,False
+shimabuku-taro,nagamine-shoshin,direct,C-14,False
+arakaki-ankichi,nagamine-shoshin,direct,C-14,False
+kuba-chojin,nagamine-shoshin,direct,C-14,False
+nagamine-shoshin,shinzato-katsuhiko,direct,C-14,False
+nagamine-shoshin,kinjo-kaoru,direct,C-14,False
+nagamine-shoshin,omine-chotoku,direct,C-14,False
+nagamine-shoshin,kushi-jokei,direct,C-14,False
+nagamine-shoshin,miyagi-seiyei,direct,C-14,False
+nagamine-shoshin,kyan-shinei,direct,C-14,False
+nagamine-shoshin,nagamine-takayoshi,direct,C-14,False
+nagamine-shoshin,suji-kenichi,direct,C-14,False
+nagamine-shoshin,rentaro-chuma,direct,C-14,False
+nagamine-shoshin,ueshiro-ansei,direct,C-14,False
+nagamine-shoshin,takami-harumi,direct,C-14,False
+nagamine-shoshin,kiokawa-takashi,direct,C-14,False
+nagamine-shoshin,koza-shoshin,direct,C-14,False
+nagamine-shoshin,wax-james,direct,C-14,False
+nagamine-shoshin,makishi-yasuharu,direct,C-14,False
+nagamine-shoshin,nakamura-seigi,direct,C-14,False
+nagamine-shoshin,kishaba-chokei,direct,C-14,False
+hanashiro-chomo,chitose-tsuyoshi,direct,C-15,False
+motobu-choyu,chitose-tsuyoshi,unclear,C-15,True
+chitose-tsuyoshi,nakahara-shigeo,direct,C-15,False
+chitose-tsuyoshi,shirohama-ichiro,direct,C-15,False
+chitose-tsuyoshi,higashi-shane,direct,C-15,False
+chitose-tsuyoshi,tsuruoka-masami,direct,C-15,False
+chitose-tsuyoshi,yamamoto,direct,C-15,False
+chitose-tsuyoshi,chitose-yasuhiro-tsuyoshi-chitose-ii,direct,C-15,False
+chitose-tsuyoshi,dometrich-william,direct,C-15,False
+chitose-tsuyoshi,tashiro-tsutomu,direct,C-15,False
+chitose-tsuyoshi,inomoto-masaru,direct,C-15,False
+chitose-tsuyoshi,akutagawa-david,direct,C-15,False
+chitose-tsuyoshi,morita-tommy,direct,C-15,False
+geka-yung,okamoto-m,direct,C-16,False
+tamae-hiroyasu,okamoto-m,direct,C-16,False
+geka-yung,nakamura-norio,direct,C-16,False
+tamae-hiroyasu,nakamura-norio,direct,C-16,False
+geka-yung,koide-masayuki,direct,C-16,False
+tamae-hiroyasu,koide-masayuki,direct,C-16,False
+taira-shinken,shimabukuro-tatsuo,direct,C-17 | D-2,False
+yabiku-moden,shimabukuro-tatsuo,direct,C-17,False
+shimabukuro-tatsuo,neshi-eiko,direct,C-17,False
+shimabukuro-tatsuo,sm-ley-art,direct,C-17,False
+shimabukuro-tatsuo,uezo-angi,direct,C-17,False
+shimabukuro-tatsuo,kinjo-chinsaku,direct,C-17,False
+shimabukuro-tatsuo,shimabukuro-kichiro,direct,C-17,False
+shimabukuro-tatsuo,yoshizato-yoneo,direct,C-17,False
+shimabukuro-tatsuo,tengan-yoshiji,direct,C-17,False
+shimabukuro-tatsuo,kinjo-masao,direct,C-17,False
+shimabukuro-tatsuo,long-herold,direct,C-17,False
+shimabukuro-tatsuo,armstrong-steven,direct,C-17,False
+shimabukuro-tatsuo,mitchum-steven,direct,C-17,False
+shimabukuro-tatsuo,nagle-don,direct,C-17,False
+shimabukuro-tatsuo,bohan-don,direct,C-17,False
+shimabukuro-tatsuo,van-lenten-frank,direct,C-17,False
+shimabukuro-tatsuo,smith-harry,direct,C-17,False
+shimabukuro-tatsuo,advincula-a-j,direct,C-17,False
+nagle-don,bohan-don,direct,C-17,False
+miyagi-chojun,miyagi-anichi,direct,C-18,False
+miyagi-chojun,miyagi-takashi-kei,direct,C-18,False
+higa-seko,takamine-choboku,direct,C-18,False
+higa-seko,higa-seikichi,direct,C-18,False
+higa-seko,izumigawa-kanki,direct,C-18,False
+higa-seko,hokama-tetsuhiro,direct,C-18,False
+izumigawa-kanki,akamine-seiichi,direct,C-18,False
+izumigawa-kanki,izumigawa-hirofumi,direct,C-18,False
+izumigawa-kanki,ichikawa-sosui,direct,C-18,False
+izumigawa-kanki,ivan-daniel,direct,C-18,False
+ichikawa-sosui,suzuki-masafumi,direct,C-18,False
+ichikawa-sosui,otsuka-takahiko,direct,C-18,False
+fukuchi-seiko,hokama-tetsuhiro,direct,C-18,False
+fukuchi-seiko,fukuchi-isao,direct,C-18,False
+fukuchi-seiko,tokashiki-iken,direct,C-18,False
+toguchi-seikichi,van-lenten-frank,direct,C-18,False
+toguchi-seikichi,white-thomas-s,direct,C-18,False
+toguchi-seikichi,kanei-katsuyoshi,direct,C-18,False
+toguchi-seikichi,roseberry-john,direct,C-18,False
+toguchi-seikichi,toguchi-seki,direct,C-18,False
+toguchi-seikichi,tamano-toshio,direct,C-18,False
+toguchi-seikichi,shinjo-masanobu,direct,C-18,False
+yagi-meitoku,shinjo-masanobu,direct,C-18,False
+yagi-meitoku,yagi-meitetsu,direct,C-18,False
+yagi-meitoku,yagi-meitatsu,direct,C-18,False
+yagi-meitoku,mirakian-anthony,direct,C-18,False
+yagi-meitoku,tamaki-yushun,direct,C-18,False
+kinjo-kame,sakihama-seijiro,direct,C-18,False
+miyazato-eiichi,kai-kuniyuki,direct,C-18,False
+miyazato-eiichi,uehara-kou,direct,C-18,False
+miyazato-eiichi,chinen-teruo,direct,C-18,False
+miyazato-eiichi,higaonna-morio,direct,C-18,False
+miyagi-anichi,higaonna-morio,direct,C-18,False
+yamaguchi-gogen,yamamoto-gonnohoye,direct,C-18,False
+yamaguchi-gogen,ujita-shozo,direct,C-18,False
+yamaguchi-gogen,tada-sago,direct,C-18,False
+yamaguchi-gogen,yamaguchi-norimi-gosei,direct,C-18,False
+yamaguchi-gogen,yamaguchi-kishio-gosen,direct,C-18,False
+yamaguchi-gogen,yamaguchi-hirofumi-goshi,direct,C-18,False
+yamaguchi-gogen,yamaguchi-wakako-gokyoku,direct,C-18,False
+yamaguchi-gogen,uchiage-kenzo,direct,C-18,False
+yamaguchi-gogen,ivan-daniel,direct,C-18,False
+yamaguchi-gogen,kurosaki-kenji,direct,C-18,False
+yamaguchi-gogen,oyama-masutatsu,direct,C-18,False
+yamaguchi-gogen,so-neichu,direct,C-18,False
+yamaguchi-gogen,urban-peter,direct,C-18,False
+yamaguchi-gogen,kisaki-tomoharu,direct,C-18,False
+yamaguchi-gogen,tasaki-tsuji,direct,C-18,False
+yamaguchi-gogen,kagawa-haruyoshi,direct,C-18,False
+oyama-masutatsu,kurosaki-kenji,direct,C-18,False
+so-neichu,oyama-masutatsu,direct,C-18,False
+so-neichu,yashiro-shizuo,direct,C-18,False
+higashionna,nakamura-shigeru,direct,C-19,False
+kuniyoshi,nakamura-shigeru,direct,C-19,False
+yabu,nakamura-shigeru,direct,C-19,False
+hanashiro,nakamura-shigeru,direct,C-19,False
+nakamura-shigeru,kina-toshimitsu,direct,C-19,False
+nakamura-shigeru,odo-seikichi,direct,C-19,False
+nakamura-shigeru,nakamura-taketo,direct,C-19,False
+nakamura-shigeru,oyata-seiyu,direct,C-19,False
+nakamura-shigeru,higa-tenyuki,direct,C-19,False
+nakamura-shigeru,maehara-seijiro,direct,C-19,False
+kojo-kafu,hayashi-shingo,direct,C-20,False
+kojo-kafu,kojo-shigeru,direct,C-20,False
+kojo-kafu,kojo-tatsumi,direct,C-20,False
+kojo-shigeru,itamai-seiji,direct,C-20,False
+kojo-shigeru,kojo-yoshiaka,direct,C-20,False
+uechi-kanei,nakahodo-tsutomu,direct,C-21,False
+uechi-kanei,tomoyose-ryuko,direct,C-21,False
+uechi-kanei,minowa-katsuhiko,direct,C-21,False
+uechi-kanei,takahara-nobunori,direct,C-21,False
+uechi-kanei,arashiro-seiyu,direct,C-21,False
+uechi-kanei,takamiyagi-shigeru,direct,C-21,False
+uechi-kanei,uechi-kanmei,direct,C-21,False
+uechi-kanei,kinjo-takashi,direct,C-21,False
+uechi-kanei,itokazu-seisho,direct,C-21,False
+uechi-kanei,maeshiro-shusei,direct,C-21,False
+uechi-kanei,itokazu-seiki,direct,C-21,False
+uechi-kanei,tomoyose-ryokichi,direct,C-21,False
+uechi-kanei,thompson-james,direct,C-21,False
+uechi-kanei,komesu-kiyomatsu,direct,C-21,False
+uechi-kanei,mattson-george,direct,C-21,False
+itokazu-seisho,kinjo-takashi,direct,C-21,False
+nakaima-kenchu,nakaima-kenko,direct,C-22 | D-5,False
+nakaima-kenko,nakaima-kenji,direct,C-22 | D-5,False
+nakaima-kenko,hayashi-teruo,direct,C-22 | D-5,False
+nakaima-kenko,sakumoto-tsugeo,direct,C-22 | D-5,False
+nakaima-kenko,nakaima-kengo,direct,C-22 | D-5,False
+nakaima-kenko,kinjo-takeyuki,direct,C-22 | D-5,False
+nakaima-kenko,arashiro-tomohiro,direct,C-22 | D-5,False
+nakaima-kenko,kuniyoshi-tsutomu,direct,C-22 | D-5,False
+kyoda-juhatsu,miyazato-eiko,direct,C-23,False
+kyoda-juhatsu,kanzaki-shigekazu,direct,C-23,False
+kyoda-juhatsu,kanzaki-shigeru,direct,C-23,False
+kyoda-juhatsu,kyoda-juko-shigemitsu,direct,C-23,False
+kyoda-juhatsu,aha-choko,direct,C-23,False
+kyoda-juhatsu,onishi-eizo,direct,C-23,False
+kyoda-juhatsu,murakami-katsumi,direct,C-23,False
+kanzaki-shigekazu,kanzaki-shigeru,direct,C-23,False
+chinen-yamagushiku,tawada-shinkazu,direct,D-1,False
+chinen-yamagushiku,kanagushiku-sanda-ufuchiku,direct,D-1 | D-4,False
+chinen-yamagushiku,chinen-sanda-yamani-chinen,direct,D-1,False
+chatan-yara,soeishi-yoshiyuki-kiyoko,direct,D-1,False
+soeishi-yoshiyuki-kiyoko,chinen-shichiyanaka,direct,D-1,False
+chinen-shichiyanaka,chinen-sanda-yamani-chinen,direct,D-1,True
+chinen-sanda-yamani-chinen,akamine-yohei,direct,D-1,False
+chinen-sanda-yamani-chinen,higa-seichin,direct,D-1,False
+chinen-sanda-yamani-chinen,higa-kisuke,direct,D-1 | D-2,False
+chinen-sanda-yamani-chinen,yabiku-moden,direct,D-1 | D-2,False
+chinen-sanda-yamani-chinen,oshiro-ogushiku-chojo,direct,D-1 | D-2,False
+chinen-sanda-yamani-chinen,chinen-masami,direct,D-1,False
+oshiro-ogushiku-chojo,toma-shiki,direct,D-1,False
+oshiro-ogushiku-chojo,izumigawa-kantoku,direct,D-1,False
+oshiro-ogushiku-chojo,oshiro-choryo,direct,D-1,False
+chinen-masami,nakazato-shugoro,direct,D-1,False
+chinen-masami,higa-seitoku,direct,D-1,False
+chinen-masami,kishaba-chogi,direct,D-1,False
+chinen-masami,kochinda-saburo,direct,D-1,False
+kishaba-chogi,shinzato-katsuhiko,direct,D-1,False
+tawada-peichin,yabiku-moden,direct,D-2,False
+kanagushiku-sanda-ufuchiku,yabiku-moden,direct,D-2 | D-4,False
+tawada-peichin,higa-kisuke,direct,D-2,False
+kanagushiku-sanda-ufuchiku,higa-kisuke,direct,D-2,False
+tawada-peichin,higa-seichiro,direct,D-2,False
+kanagushiku-sanda-ufuchiku,higa-seichiro,direct,D-2,False
+chinen-sanda-yamani-chinen,higa-seichiro,direct,D-2,False
+tawada-peichin,oshiro-ogushiku-chojo,direct,D-2,False
+kanagushiku-sanda-ufuchiku,oshiro-ogushiku-chojo,direct,D-2,False
+yabiku-moden,taira-shinken,direct,D-2,False
+mabuni-kenwa,taira-shinken,direct,D-2,False
+kanegawa-gimu,taira-shinken,direct,D-2,False
+kamiya-jensei,taira-shinken,direct,D-2,False
+taira-shinken,sakagami-ryusho,direct,D-2,False
+taira-shinken,demura-fumio,direct,D-2,False
+taira-shinken,yagi-meitoku,direct,D-2,False
+taira-shinken,nagaishi-fumio,direct,D-2,False
+taira-shinken,minowa-katsuhiko,direct,D-2,False
+taira-shinken,izumigami-kanki,direct,D-2,False
+taira-shinken,akamine-eisuke,direct,D-2,False
+taira-shinken,kinjo-kazufumi,direct,D-2,False
+taira-shinken,shimabukuro-eizo,direct,D-2,False
+taira-shinken,taira-isamu,direct,D-2,False
+taira-shinken,inoue-motokotsu,direct,D-2,False
+taira-shinken,hayashi-teruo,direct,D-2,False
+taira-shinken,nakamoto-masahiro,direct,D-2,False
+taira-shinken,nakasone-koshin,direct,D-2,False
+higa-kisuke,akamine-eisuke,direct,D-2,False
+higa-seichiro,akamine-eisuke,direct,D-2,False
+akamine-eisuke,akamine-hiroshi,direct,D-2,False
+akamine-eisuke,herbst-devorah-dometrich,direct,D-2,False
+inoue-motokotsu,inoue-kishio,direct,D-2,False
+maeshiro-chotoku,nakamoto-masahiro,direct,D-2,False
+gushikawa-tairagua,jitode-moshigua,direct,D-3,False
+gushikawa-tairagua,matayoshi-shinko,direct,D-3,False
+gushikawa-tairagua,ire-matsutaro,direct,D-3,False
+matayoshi-shinchin,matayoshi-shinko,direct,D-3,False
+jitode-moshigua,matayoshi-shinko,direct,D-3,False
+matayoshi-shinko,kakuzo-michio,direct,D-3,False
+matayoshi-shinko,matayoshi-shinpo,direct,D-3,False
+kakuzo-michio,odo-seikichi,direct,D-3,False
+kakuzo-michio,matayoshi-shinpo,direct,D-3,False
+matayoshi-shinpo,odo-seikichi,direct,D-3,False
+matayoshi-shinpo,hokama-tetsuhiro,direct,D-3,False
+matayoshi-shinpo,kanamura-konshin,direct,D-3,False
+matayoshi-shinpo,kinjo-takashi,direct,D-3,False
+matayoshi-shinpo,kanei-katsuyoshi,direct,D-3,False
+matayoshi-shinpo,itokazu-seisho,direct,D-3,False
+matayoshi-shinpo,yamashiro-kenichi,direct,D-3,False
+matayoshi-shinpo,gakiya-yoshiaki,direct,D-3,False
+matayoshi-shinpo,yamashita-tadashi,direct,D-3,False
+kanagushiku-sanda-ufuchiku,takahashi-saburo,direct,D-4,False
+kanagushiku-sanda-ufuchiku,kina-shosei,direct,D-4,False
+takahashi-saburo,isa-kaisho,direct,D-4,False
+kina-shosei,isa-kaisho,direct,D-4,False
+kina-shosei,moy-james,direct,D-4,False
+kina-shosei,kina-masanobu,direct,D-4,False
+kina-shosei,kyan-shinei,direct,D-4,False
+kina-shosei,izumigawa-kantoku,direct,D-4,False
+kina-shosei,oshiro-choryo,direct,D-4,False
+kina-shosei,kinjo-seiko,direct,D-4,False
+sakiyama-kitoku,kuniyoshi-shinkichi,direct,D-5,False
+kuniyoshi-shinkichi,nakaima-kenchu,uncertain,D-5,True
+nakamura-heisaburo,miyagi-masakazu,direct,D-5,False

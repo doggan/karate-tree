@@ -1,0 +1,26 @@
+# "The Genealogy of Major Karate Styles" inset. Source style > derived styles
+# "!" after a style explains why that link or name is unclear.
+# "(Shuri)" and "(Shuri-Tomari)" are my labels: the chart prints two separate boxes, both just "Shorin-ryu".
+# note: The relative position of each Style-Name is NOT a representation of seniority or hierarchy.
+Gotende > Shurite; Motobu-ryu Gotende (Okinawa)
+Tomarite > Shorin-ryu (Shuri-Tomari)
+Shurite > Shorin-ryu (Shuri-Tomari); Shorin-ryu (Shuri)
+Shorin-ryu (Shuri) > Matsumura Seito Shorin-ryu
+Shorin-ryu (Shuri-Tomari) > Isshin-ryu; Gohakukai; "Kyan" Shorin-ryu; Matsubayashi-ryu Shorin-ryu; Shorinji-ryu Kenkokan; Chito-ryu; Motobu-ryu (Japan); "Kobayashi-ryu" Shorin-ryu; Tozan-ryu; Gensei-ryu; Ishimine-ryu; Rembukai; "Proto" Shotokan; Shobukan; Shito-ryu; Shudokan; Bugeikan; Okinawa Kenpo
+Shorei-ryu > Chito-ryu; Shito-ryu; Shudokan; Naha-te; Ryuei-ryu; Uechi-ryu; Kojo-ryu
+Goju-ryu > Isshin-ryu; Gohakukai; Shobayoshi-ryu Shorin-ryu; Kenyu-ryu; Kyokushin
+"Kyan" Shorin-ryu > Shobayoshi-ryu Shorin-ryu; Shorinji-ryu (Okinawa); Seibukan
+Seibukan > "Chubu-Shorin-ryu"; Renshinkan Shorinji-ryu; Seidokan Shorin-ryu; Chintokan Shorin-ryu
+Chito-ryu > Yoshukai
+"Kobayashi-ryu" Shorin-ryu > Kushin-ryu; Tozan-ryu
+"Proto" Shotokan > Shotokan; Wado-ryu; Shindojinen-ryu; Nippon Kenpo
+Shotokan > Chidokan
+Shito-ryu > Nippon Kenpo; Shindojinen-ryu; Seito Shito-ryu; Itosukai; Tani-ha; Motobu-ha; Hayashi-ha !the line passes through the Motobu-ha branch, so the direct link is unclear; Shiraishi-ha; Kenyu-ryu
+Tani-ha > Sankudo; Kenshikan Kenpo
+Sankudo > Hambudo
+Motobu-ha > Hayashi-ha; Kotaka-ha
+Shudokan > So-ryu; Doshinkan; Koeikan
+Naha-te > Okinawa Kenpo; To'on-ryu; Goju-ryu
+To'on-ryu > Koeikan
+Kyokushin > Ashihara; Seido-ryu
+Uechi-ryu > Konan-ryu (Pangainun-ryu) !partly hidden by glare; Shohei-ryu !partly hidden by glare
