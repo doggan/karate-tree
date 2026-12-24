@@ -1,4 +1,4 @@
-import { Alert, Anchor, Badge, Group, Paper, Stack, Text, Title } from "@mantine/core";
+import { Alert, Anchor, Badge, Button, Paper, Stack, Text, Title } from "@mantine/core";
 import { useEffect } from "react";
 import {
   ANNOTATION_LABELS,
@@ -10,7 +10,9 @@ import {
   type Link,
   type LinkKind,
 } from "./data";
-import { personHref, searchHref } from "./route";
+import { Legend } from "./Legend";
+import { NotFound } from "./NotFound";
+import { lineageHref, personHref, searchHref } from "./route";
 
 const KIND_NOTES: Partial<Record<LinkKind, string>> = {
   group: "Linked as a group on the chart, not one to one",
@@ -94,20 +96,12 @@ export function PersonPage({ id }: { id: string }) {
   const person = peopleById.get(id);
 
   useEffect(() => {
-    document.title = person ? `${person.name} - Karate lineage` : "Not found - Karate lineage";
+    if (person) document.title = `${person.name} - Karate lineage`;
     window.scrollTo(0, 0);
   }, [person]);
 
   if (!person) {
-    return (
-      <Stack gap="xs">
-        <Title order={1}>No such person</Title>
-        <Text>
-          The name may have been corrected since this link was made.{" "}
-          <Anchor href={searchHref({})}>Search for them instead</Anchor>.
-        </Text>
-      </Stack>
-    );
+    return <NotFound />;
   }
 
   const { teachers, students, peers } = lineageOf(id);
@@ -133,6 +127,10 @@ export function PersonPage({ id }: { id: string }) {
                 </Text>
               )}
             </div>
+
+            <Button component="a" href={lineageHref(id)} variant="light">
+              Explore lineage
+            </Button>
 
             {notes.length > 0 && (
               <Alert color="red" title="To review">
@@ -167,20 +165,7 @@ export function PersonPage({ id }: { id: string }) {
       </div>
 
       {(kinds.has("uncertain") || kinds.has("unclear")) && (
-        <Group component="dl" className="legend" gap="xl" mt="xl">
-          <div>
-            <dt className="direct">Solid</dt>
-            <dd>drawn as a solid line on the chart</dd>
-          </div>
-          <div>
-            <dt className="uncertain">Dashed</dt>
-            <dd>dashed or marked "?" on the chart</dd>
-          </div>
-          <div>
-            <dt className="unclear">Dotted</dt>
-            <dd>can't tell from the photos who the line joins</dd>
-          </div>
-        </Group>
+        <Legend />
       )}
     </>
   );

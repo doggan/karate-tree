@@ -3,6 +3,7 @@ import "./styles.css";
 import { Anchor, Badge, Container, createTheme, Group, MantineProvider, Text } from "@mantine/core";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+import { LineagePage } from "./LineagePage";
 import { PersonPage } from "./PersonPage";
 import { searchHref, useRoute } from "./route";
 import { SearchPage } from "./SearchPage";
@@ -17,10 +18,12 @@ const theme = createTheme({
 
 function App() {
   const route = useRoute();
+  // The tree uses the full width of the window.
+  const wide = route.page === "lineage";
   return (
     <>
       <header className="site-header">
-        <Container size="lg" py="md">
+        <Container size="lg" fluid={wide} py="md">
           <Group justify="space-between">
             <Group gap="sm" align="baseline">
               <Anchor href={searchHref({})} c="dark.9" fw={700} fz="lg" underline="never">
@@ -30,12 +33,14 @@ function App() {
                 From the Karateka Keizu chart, 2000
               </Text>
             </Group>
-            {route.page === "person" && <Anchor href={searchHref({})}>Search all people</Anchor>}
+            {route.page !== "search" && <Anchor href={searchHref({})}>Search all people</Anchor>}
           </Group>
         </Container>
       </header>
-      <Container component="main" size="lg" py="xl">
-        {route.page === "person" ? <PersonPage id={route.id} /> : <SearchPage filters={route.filters} />}
+      <Container component="main" size="lg" fluid={wide} py={wide ? "md" : "xl"}>
+        {route.page === "search" && <SearchPage filters={route.filters} />}
+        {route.page === "person" && <PersonPage id={route.id} />}
+        {route.page === "lineage" && <LineagePage id={route.id} />}
       </Container>
     </>
   );

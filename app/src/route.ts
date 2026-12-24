@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from "react";
 import type { Filters } from "./search";
 
-export type Route = { page: "search"; filters: Filters } | { page: "person"; id: string };
+export type Route = { page: "search"; filters: Filters } | { page: "person" | "lineage"; id: string };
 
 function safeDecode(text: string): string {
   try {
@@ -13,8 +13,8 @@ function safeDecode(text: string): string {
 
 export function parseRoute(hash: string): Route {
   const [path = "", params = ""] = hash.replace(/^#/, "").split("?", 2);
-  const id = path.match(/^\/person\/(.+)$/)?.[1];
-  if (id) return { page: "person", id: safeDecode(id) };
+  const [, page, id] = path.match(/^\/(person|lineage)\/(.+)$/) ?? [];
+  if (id) return { page: page === "lineage" ? "lineage" : "person", id: safeDecode(id) };
   const search = new URLSearchParams(params);
   return {
     page: "search",
@@ -27,6 +27,7 @@ export function parseRoute(hash: string): Route {
 }
 
 export const personHref = (id: string) => `#/person/${encodeURIComponent(id)}`;
+export const lineageHref = (id: string) => `#/lineage/${encodeURIComponent(id)}`;
 
 export function searchHref({ query = "", section = "", review = false }: Partial<Filters>): string {
   const params = new URLSearchParams();

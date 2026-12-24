@@ -11,8 +11,9 @@ import {
   sections,
   sectionsById,
 } from "./data";
-import { parseRoute, personHref, searchHref } from "./route";
+import { lineageHref, parseRoute, personHref, searchHref } from "./route";
 import { search } from "./search";
+import { buildSide, flatten, MAX_NODES, nextGeneration, toggle } from "./tree";
 
 const find = (query: string, rest = {}) => search({ query, section: "", review: false, ...rest });
 const ids = (query: string, rest = {}) => find(query, rest).map((r) => r.person.id);
@@ -82,6 +83,53 @@ describe("lineage", () => {
   });
 });
 
+describe("lineage tree", () => {
+  const none = new Set<string>();
+  const names = (nodes: ReturnType<typeof buildSide>) => nodes.map((n) => n.link.person.id);
+
+  it("starts with one generation and opens one branch at a time", () => {
+    const first = buildSide("hokama-tetsuhiro", "teachers", none);
+    expect(names(first)).toEqual(lineageOf("hokama-tetsuhiro").teachers.map((l) => l.person.id));
+    expect(first.every((n) => n.children.length === 0)).toBe(true);
+
+    const open = toggle(none, "teachers/higa-seko");
+    const higa = buildSide("hokama-tetsuhiro", "teachers", open).find((n) => n.link.person.id === "higa-seko");
+    expect(names(higa?.children ?? [])).toEqual(lineageOf("higa-seko").teachers.map((l) => l.person.id));
+  });
+
+  it("closes everything beyond a closed branch, but not similarly named neighbours", () => {
+    const open = new Set(["students/a", "students/a/b", "students/a-2", "teachers/a"]);
+    expect([...toggle(open, "students/a")]).toEqual(["students/a-2", "teachers/a"]);
+  });
+
+  it("adds generations until everyone is shown", () => {
+    let open: ReadonlySet<string> = none;
+    let steps = 0;
+    for (;;) {
+      const next = nextGeneration(buildSide("miyagi-chojun", "students", open), open);
+      if (next.status !== "ready") {
+        expect(next.status).toBe("complete");
+        break;
+      }
+      open = next.open;
+      steps += 1;
+    }
+    expect(steps).toBeGreaterThan(1);
+    expect(flatten(buildSide("miyagi-chojun", "students", open)).every((n) => n.open || n.count === 0)).toBe(true);
+  });
+
+  it("refuses a generation that would be too large", () => {
+    let open: ReadonlySet<string> = none;
+    let next = nextGeneration(buildSide("kusanku", "students", open), open);
+    while (next.status === "ready") {
+      open = next.open;
+      next = nextGeneration(buildSide("kusanku", "students", open), open);
+    }
+    expect(next.status).toBe("too-many");
+    expect(flatten(buildSide("kusanku", "students", open)).length).toBeLessThanOrEqual(MAX_NODES);
+  });
+});
+
 describe("dataset", () => {
   it("only refers to things that exist", () => {
     for (const a of annotations) {
@@ -108,6 +156,7 @@ describe("routes", () => {
     const filters = { query: "a & b", section: "C-8A", review: true };
     expect(parseRoute(searchHref(filters))).toEqual({ page: "search", filters });
     expect(parseRoute(personHref("aha-choko"))).toEqual({ page: "person", id: "aha-choko" });
+    expect(parseRoute(lineageHref("aha-choko"))).toEqual({ page: "lineage", id: "aha-choko" });
   });
 
   it("survives a malformed address", () => {

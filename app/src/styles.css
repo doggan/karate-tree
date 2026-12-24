@@ -98,8 +98,8 @@ h1 {
 }
 
 /* The bracket: a vertical line down the list with a tick to each name. */
-.teachers li::before,
-.students li::before {
+.links.teachers li::before,
+.links.students li::before {
   position: absolute;
   top: 1.05rem;
   left: 0;
@@ -108,8 +108,8 @@ h1 {
   border-top: 2px solid var(--line);
 }
 
-.teachers li::after,
-.students li::after {
+.links.teachers li::after,
+.links.students li::after {
   position: absolute;
   top: 0;
   bottom: 0;
@@ -140,6 +140,7 @@ h1 {
 }
 
 .legend {
+  margin-top: var(--mantine-spacing-xl);
   font-size: var(--mantine-font-size-sm);
 }
 
@@ -162,17 +163,17 @@ h1 {
 
 /* On wide screens the teachers' bracket opens towards the person. */
 @media (min-width: 56.01rem) {
-  .teachers {
+  .links.teachers {
     text-align: right;
   }
 
-  .teachers li {
+  .links.teachers li {
     justify-items: end;
     padding: 0.35rem 1.75rem 0.35rem 0;
   }
 
-  .teachers li::before,
-  .teachers li::after {
+  .links.teachers li::before,
+  .links.teachers li::after {
     right: 0;
     left: auto;
   }
@@ -186,5 +187,205 @@ h1 {
 
   .person {
     order: -1;
+  }
+}
+
+/* Lineage tree: earlier generations grow to the left, later ones to the right. */
+.lineage-page {
+  --tick: 1.2rem;
+  --gap: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--mantine-spacing-sm);
+}
+
+.lineage-page .legend {
+  margin-top: 0;
+}
+
+.canvas {
+  overflow: auto;
+  background: var(--mantine-color-white);
+  border: 1px solid var(--mantine-color-gray-3);
+  border-radius: var(--mantine-radius-md);
+}
+
+.tree {
+  display: flex;
+  align-items: flex-start;
+  width: max-content;
+  padding: 1.5rem;
+}
+
+.node,
+.root {
+  position: relative;
+  flex: none;
+  width: 13rem;
+  padding: 0.4rem 0.65rem;
+  background: var(--mantine-color-white);
+  border: 1px solid var(--mantine-color-gray-3);
+  border-radius: var(--mantine-radius-sm);
+}
+
+.root {
+  width: 15rem;
+  background: var(--mantine-color-indigo-0);
+  border-color: var(--mantine-color-indigo-4);
+}
+
+.flag {
+  display: flex;
+  width: fit-content;
+  margin-top: 0.25rem;
+  cursor: pointer;
+}
+
+.side {
+  position: relative;
+}
+
+.side ul {
+  position: relative;
+}
+
+.side li {
+  position: relative;
+  padding-bottom: 0.6rem;
+}
+
+/* Each entry: a tick to the entry, and its share of the bracket's vertical line. */
+.side li::before,
+.side li::after {
+  position: absolute;
+  left: calc(-1 * var(--gap));
+  content: "";
+}
+
+.side li::before {
+  top: var(--tick);
+  width: var(--gap);
+  border-top: 2px solid var(--line);
+}
+
+.side li::after {
+  top: 0;
+  bottom: 0;
+  border-left: 2px solid var(--line);
+}
+
+.side li:last-child::after {
+  bottom: auto;
+  height: calc(var(--tick) + 2px);
+}
+
+.side li.uncertain::before {
+  border-top-style: dashed;
+}
+
+.side li.unclear::before {
+  border-top: 3px dotted var(--line);
+}
+
+@media (min-width: 56.01rem) {
+  .lineage-page {
+    /* The rest of the window below the site header, so the tree scrolls in place. */
+    height: calc(100dvh - 7rem);
+    min-height: 28rem;
+  }
+
+  .canvas {
+    flex: 1;
+    min-height: 0;
+  }
+
+  /* Room to scroll on both sides, so opening a branch never has to move the rest of the tree. */
+  .tree {
+    padding-inline: 50vw;
+  }
+
+  .side-title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .side li {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .side ul {
+    margin-left: calc(2 * var(--gap));
+  }
+
+  /* The stub from the parent to the bracket. */
+  .side ul::before {
+    position: absolute;
+    top: var(--tick);
+    left: calc(-2 * var(--gap));
+    width: var(--gap);
+    content: "";
+    border-top: 2px solid var(--line);
+  }
+
+  .side li:first-child::after {
+    top: var(--tick);
+  }
+
+  .side li:first-child:last-child::after {
+    display: none;
+  }
+
+  .side.teachers li {
+    flex-direction: row-reverse;
+  }
+
+  .side.teachers ul {
+    margin-right: calc(2 * var(--gap));
+    margin-left: 0;
+  }
+
+  .side.teachers ul::before {
+    right: calc(-2 * var(--gap));
+    left: auto;
+  }
+
+  .side.teachers li::before,
+  .side.teachers li::after {
+    right: calc(-1 * var(--gap));
+    left: auto;
+  }
+
+  .nobody {
+    padding: 0.4rem 1.25rem;
+  }
+}
+
+/* Narrow screens: the same tree, indented downwards. */
+@media (max-width: 56rem) {
+  .tree {
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: 0.75rem;
+  }
+
+  .root {
+    order: -1;
+  }
+
+  .side ul {
+    padding-top: 0.6rem;
+    margin-left: var(--gap);
+  }
+
+  .side li:first-child::after {
+    top: -0.6rem;
+  }
+
+  .side li:first-child:last-child::after {
+    height: calc(var(--tick) + 0.6rem + 2px);
   }
 }
